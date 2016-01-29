@@ -1,0 +1,23 @@
+## CSE 201 Intro to Computer Science I
+
+~~~~
+Course Number : CSE 201
+Course Title  : Introduction to Computer Science I
+Institution   : CSUSB
+Quarter       : Spring 2016
+Instructor    : David Turner
+Syllabus      : syllabus
+Reading: [C++ tutorial](http://www.cplusplus.com/doc/tutorial/) 
+Reference: [Standard C++ Library reference](http://www.cplusplus.com/reference/)
+~~~~
+
+## Command Line
+
+* Learn how to work from the Linux command line.
+* Learn a simple approach to compile and run console programs written in C++.
+* Develop a basic understanding of computer hardware and software.
+
+* Read [Compilers](http://www.cplusplus.com/doc/tutorial/introduction/) 
+* Read [Structure of a Program](http://www.cplusplus.com/doc/tutorial/program_structure/)
+
+

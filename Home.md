@@ -9,8 +9,10 @@ Instructor    : David Turner
 Syllabus      : syllabus
 ~~~~
 
-Reading: [C++ tutorial](http://www.cplusplus.com/doc/tutorial/) 
-Reference: [Standard C++ Library reference](http://www.cplusplus.com/reference/)
+## References
+
+* [C++ tutorial](http://www.cplusplus.com/doc/tutorial/) 
+* [Standard C++ Library reference](http://www.cplusplus.com/reference/)
 
 ## Command Line
 

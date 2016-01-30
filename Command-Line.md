@@ -20,7 +20,7 @@ You can simply log into one of these computers and work in the lab.  You can als
 
 The lab instructor will give you a username and password for these computers, or will explain how to get one. 
 
-_2) On a Lab Machine but Remotely
+__2) On a Lab Machine but Remotely__
 
 You can also work on a lab computer from a remote computer. You have 2 choices for working on a lab machine remotely.
 

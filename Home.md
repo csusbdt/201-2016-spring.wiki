@@ -41,4 +41,5 @@ Adjust point values in assingments
 * [[Vectors]]
 * [[Searching and Sorting]]
 * [[Application Development]]
+   * Learn how to solve programming problems with classes.
 * [[Application Development]]

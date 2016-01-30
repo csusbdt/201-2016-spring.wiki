@@ -6,6 +6,10 @@
 * Understand the concept of scope.
 * Understand how to test programs, including the concepts of unit testing, boundary cases and test coverage.
 
+## Assignment Folder
+
+Place source code files for this assignment in a folder named _functions_ within your Cloud9 workspace. The files should be named as _ex1.cpp_ for exercise 1, _ex2.cpp_ for exercise 2, and so on.
+
 ## Exercise 1: Detecting prime numbers with functions (10 points)
 
 Implement a function that takes an integer value and returns true if the integer is a prime number and false otherwise. The function should have the following signature.
@@ -64,3 +68,4 @@ The following shows how to save the output of your program to a file named color
 ~~~
 ./a.out > colors.html
 ~~~
+

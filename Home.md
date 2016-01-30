@@ -14,7 +14,9 @@ Syllabus      : syllabus
 * [C++ tutorial](http://www.cplusplus.com/doc/tutorial/) 
 * [Standard C++ Library reference](http://www.cplusplus.com/reference/)
 
-## Command Line
+## Lecture Topics and Reading
+
+### Command Line
 
 * Learn how to work from the Linux command line.
 * Learn a simple approach to compile and run console programs written in C++.

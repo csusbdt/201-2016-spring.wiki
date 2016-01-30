@@ -26,7 +26,7 @@ Syllabus      : syllabus
 * Read [Structure of a Program](http://www.cplusplus.com/doc/tutorial/program_structure/)
 
 
-** Lab Schedule
+## Lab Schedule
 
 * [[Command Line]]
 * [[C++ Basics]]

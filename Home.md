@@ -29,7 +29,7 @@ Syllabus      : syllabus
 ## Lab Schedule
 
 * [[Command Line]]
-* [[C++ Basics]]
+* [[Basics]]
 * [[Algorithms]]
 * [[Arrays]]
 * [[Functions]]

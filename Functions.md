@@ -69,3 +69,6 @@ The following shows how to save the output of your program to a file named color
 ./a.out > colors.html
 ~~~
 
+## Submit Your Work
+
+Submit your work by sending the url of your Cloud9 workspace to the teaching assistant and CC me.  The subject line of your email should be _201 Assignment: Functions_.

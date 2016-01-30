@@ -17,3 +17,8 @@ Provide an implementation of the mymaximum function whose declaration is shown a
 
 Write test code that thoroughly tests the function. The test code should use assertions.
 
+
+
+## Submit Your Work
+
+Submit your work by sending the url of your Cloud9 workspace to the teaching assistant and CC me.  The subject line of your email should be _201 Assignment: Arrays_.

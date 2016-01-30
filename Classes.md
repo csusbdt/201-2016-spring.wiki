@@ -72,13 +72,7 @@ Number.cpp  contains the implementation of the constructor and isPrime
 
 Include a UML class diagram within a multi-line comment in Number.h.
 
-## Exercise 2: Listing prime numbers with the number class (20 points)
-
-Write a program that prompts the user to enter a number larger than 2. The program should use the Number class you developed in exercise 1 to determine the prime numbers between 2 and the number entered, and display them in the console window.
-
-This is a problem you did in a previous lab. However, this time you will make use of your Number class in the solution.
-
-### Exercise 3: An Egg Carton Class (20 points)
+### Exercise 2: An Egg Carton Class (20 points)
 
 Provide an implementation of the egg carton class described bellow. Develop test code that tests your implementation.
 

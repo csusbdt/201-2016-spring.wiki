@@ -5,41 +5,36 @@
 
 ## Preparation
 
-There are several different environments that you can work in to complete
-the assignments in this course.  These environments are described as follows.
+You will submit your assignments using a [Cloud9](https://c9.io/) workspace.  To get set up, do the following.
+
+* Create a free Cloud9 account.
+* Create a Cloud9 workspace named cse201 using the C/C++ project type.
+* Share your cse201 workspace with the teaching assistant and me. My Cloud9 id is csusbdt and Suhmitha's id is sushmitha10.
+
+Although you will submit your work using Cloud9, there are several other environments that you can work in, which are described as follows.
 
 __1) On a Lab Machine__
 
 The lab rooms (JB 358 and 359) contain computers that are running the Linux operating system.
-You can simply log into one of these computers and work in the lab.
+You can simply log into one of these computers and work in the lab.  You can also access Cloud9 from these computers.
 
-The lab instructor will give you a username and password or will explain how to get one. 
-You can log into any computer in JB 358 and JB 359 with the same username and password.
+The lab instructor will give you a username and password for these computers, or will explain how to get one. 
 
-__2) On a Lab Machine but Remotely__
+_2) On a Lab Machine but Remotely
 
-You can also work on a lab computer from a remote computer.
-You have 2 choices for working on a lab machine remotely. 
+You can also work on a lab computer from a remote computer. You have 2 choices for working on a lab machine remotely.
 
-* <a [How to work remotely using SSH](file:///Users/davidturner/csusbdt.github.com/201/ssh.html) Gives access to console interface only.
-* [How to use SSH X11 Forwarding](http://cse.csusb.edu/labs/#how-to-access-the-lab-computers-remotely) Gives access to GUI interface.)
+* [How to work remotely using SSH](http://csusbdt.github.com/201b/ssh.html) Gives access to console interface only.
+* [How to use SSH X11 Forwarding](http://cse.csusb.edu/labs/#how-to-access-the-lab-computers-remotely) Gives access to GUI interface.
 
-__3) In a Cloud9 Workspace__
-
-You can work in a [Cloud9](https://c9.io/) workspace, which you access through a website.
-
-* Create a free Cloud9 account.
-* Create a Cloud9 workspace named cse201 using the C/C++ project type.</li>
-* Share your cse201 workspace with the teaching assistant and me. My Cloud9 id is csusbdt and Suhmitha's id is sushmitha10.
-
-__4) In OS X__
+__3) In OS X__
 
 You can easily use a Mac to do the assignments in this course. However, you will need to install Xcode to have access to a C++ compiler. You can get XCode for free from the App Store.
 
 On a Mac, I recommend that you use work from the command line in the way that I demonstrate in lecture
 rather than using the graphical user interface of XCode. However, it is good to learn the XCode graphical interface, so you have the time and interest, I encourage you to do this.
 
-__5) In Linux__
+__4) In Linux__
 
 If you have access to a computer that runs the Linux operating system, you will need to install the GNU C++ compiler if not already installed. Try the following command to find out.
 
@@ -61,7 +56,7 @@ apt-get install gcc-c++
 
 There are also other possible ways to install the Gnu C++ compiler, which are not covered here.
 
-__6) In Windows__
+__5) In Windows__
 
 Doing the work in this course on a Windows computer is more complicated than the other options.  The simplest way to work from Windows is to use Cloud9 as described above.
 

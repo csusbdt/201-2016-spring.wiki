@@ -64,9 +64,11 @@ int main(int argc, char * argv[])
 
 Your solution to this exercise should contain the following three files.
 
-ex1.cpp | contains the test code given above
-Number.h | contains the Number class declaration
-Number.cpp | contains the implementation of the constructor and isPrime
+~~~
+ex1.cpp     contains the test code given above
+Number.h    contains the Number class declaration
+Number.cpp  contains the implementation of the constructor and isPrime
+~~~
 
 Include a UML class diagram within a multi-line comment in Number.h.
 
@@ -76,10 +78,11 @@ Write a program that prompts the user to enter a number larger than 2. The progr
 
 This is a problem you did in a previous lab. However, this time you will make use of your Number class in the solution.
 
-Exercise 3: An Egg Carton Class (20 points)
+### Exercise 3: An Egg Carton Class (20 points)
 
 Provide an implementation of the egg carton class described bellow. Develop test code that tests your implementation.
 
+~~~
 +----------------------------------------------------------------+
 |                                                                |
 |                           EggCarton                            |
@@ -97,6 +100,8 @@ Provide an implementation of the egg carton class described bellow. Develop test
 | + getTotalEggs() : int                                         |
 |                                                                |
 +----------------------------------------------------------------+
+~~~
+
 Figure 1
 
 The UML class diagram for the EggCarton class is shown in Figure 1. Instances of this class represent egg cartons that can hold up to 12 eggs. The class provides functions to add white and brown eggs. All of the functions that modify the number of eggs in the carton return false if the operation can not be done exactly as requested. For example, if there are 3 white eggs and 0 brown eggs, then addBrownEggs(10) returns false and the number of white eggs remains at 3 and brown eggs at 0. There is a member function called getTotalEggs, which returns the total number of white and brown eggs together. For example, if the carton has 1 brown and 2 white eggs, then getTotalEggs returns 3.

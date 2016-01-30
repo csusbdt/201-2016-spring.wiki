@@ -3,7 +3,9 @@
 * Learn how to use vectors and arrays.
 * Learn how to write algorithms that perform sequential (linear) processing.
 
+## Assignment Folder
 
+Place source code files for this assignment in a folder named _arrays_ within your Cloud9 workspace. The files should be named as _ex1.cpp_ for exercise 1, _ex2.cpp_ for exercise 2, and so on.
 
 ## Exercise 1: Finding the maximum value (5 points)
 

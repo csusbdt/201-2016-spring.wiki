@@ -94,12 +94,12 @@ This section explains how to write, compile and run a simple C++ console program
 Create a file named _hello.cpp_ with the following contents.
 
 ~~~
-#include &lt;iostream>
+#include <iostream>
 
 using namespace std;
 
 int main(int argc, char * args[]) {
-    cout &lt;&lt; "hello\n";
+    cout << "hello\n";
 }
 ~~~
 

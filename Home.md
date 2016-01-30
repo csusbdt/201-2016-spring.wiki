@@ -9,6 +9,10 @@ Instructor    : David Turner
 Syllabus      : syllabus
 ~~~~
 
+# TODO:
+
+Adjust point values in assingments
+
 ## References
 
 * [C++ tutorial](http://www.cplusplus.com/doc/tutorial/) 

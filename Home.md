@@ -26,3 +26,15 @@ Syllabus      : syllabus
 * Read [Structure of a Program](http://www.cplusplus.com/doc/tutorial/program_structure/)
 
 
+** Lab Schedule
+
+* [[Command Line]]
+* [[C++ Basics]]
+* [[Algorithms]]
+* [[Arrays]]
+* [[Functions]]
+* [[Classes]]
+* [[Vectors]]
+* [[Searching and Sorting]]
+* [[Application Development]]
+* [[Application Development]]

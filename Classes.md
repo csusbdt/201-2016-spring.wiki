@@ -7,7 +7,11 @@
 * Understand how to overload member functions.
 * Learn how to break the source code for a program into separate files (compilation units).
 
-Exercise 1: A number class (20 points)
+## Assignment Folder
+
+Place source code files for this assignment in a folder named _classes_ within your Cloud9 workspace. The files should be named as _ex1.cpp_, _Number.cpp_, _Number.h_ for exercise 1, and _ex2.cpp_, _EggCarton.cpp_ and _EggCarton.h_ for exercise 2.
+
+## Exercise 1: A number class (20 points)
 
 Develop a class called Number that represents an integer value. The class should have a constructor that takes the integer value as its only argument. The constructor should store this value in a private member variable.
 
@@ -17,6 +21,7 @@ Define another member function called isDivisibleBy that takes a single integer 
 
 Test your implementation of the Number class using the following test code.
 
+~~~
 #include <iostream>
 #include <cassert>
 #include "Number.h"
@@ -55,17 +60,17 @@ int main(int argc, char * argv[])
     cout << "All tests passed.\n";
     cin.get();  // Use if debugging program in Visual Studio.
 }
+~~~
+
 Your solution to this exercise should contain the following three files.
 
-ex1.cpp
-contains the test code given above
-Number.h
-contains the Number class declaration
-Number.cpp
-contains the implementation of the constructor and isPrime
+ex1.cpp | contains the test code given above
+Number.h | contains the Number class declaration
+Number.cpp | contains the implementation of the constructor and isPrime
+
 Include a UML class diagram within a multi-line comment in Number.h.
 
-Exercise 2: Listing prime numbers with the number class (20 points)
+## Exercise 2: Listing prime numbers with the number class (20 points)
 
 Write a program that prompts the user to enter a number larger than 2. The program should use the Number class you developed in exercise 1 to determine the prime numbers between 2 and the number entered, and display them in the console window.
 

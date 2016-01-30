@@ -116,4 +116,4 @@ Modify the source code in _hello.cpp_ so that it displays _Hello, Alice._ Test t
 
 To complete this lab, send an email to the teaching assistant that includes a link to your Codecademy profile and the URL of your Cloud9 cse201 workspace.
 
-For full credit on this assignment, your profile should list _Learn the Command Line_ as a completed skill.
+For full credit on this assignment, your Codecademy profile should list _Learn the Command Line_ as a completed skill and the hello program in your Cloud9 workspace should compile and run.

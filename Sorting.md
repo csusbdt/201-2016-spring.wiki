@@ -4,6 +4,10 @@
 * Learn about sorting algorithms.
 * Learn about time complexity.
 
+## Assignment Folder
+
+Place source code files for this assignment in a folder named _sorting_ within your Cloud9 workspace. The files should be named as _ex1.cpp_ for exercise 1, and _slow.cpp_ and _fast.cpp_ for exercise 2.
+
 ## Exercise 1: Sorting (20 points)
 
 ~~~

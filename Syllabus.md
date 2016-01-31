@@ -67,7 +67,7 @@ Writing a program to produce required behavior is not good enough for a full sco
 | Cleanliness | Have unnecessary variables and logic been removed from the code? |
 | Logical indentation | Does indentation show logical structure? |
 | Consistent indentation | Does indentation follow a consistent policy? |
-| Portable indentation | If tabs are used for indentation, are they used everywhere instead of spaces?<br><br> Keep in mind that tabs display differently in different viewing and editing tools. This is a problem if you mix spaces with tabs to achieve indentation. If you use tabs, then make sure that you do not use spaces anywhere in your code to achieve indentation. |
+| Portable indentation | If tabs are used for indentation, are they used everywhere instead of spaces?<br><br> _Keep in mind that tabs display differently in different viewing and editing tools. This is a problem if you mix spaces with tabs to achieve indentation. If you use tabs, then make sure that you do not use spaces anywhere in your code to achieve indentation._ |
 | Logical spacing | Does spacing show logical structure? |
 | Consistent spacing | Does spacing follow a consistent policy? |
 | Expressive and clear naming | Do variables, functions and classes have names that clearly express their purpose in the program? |
@@ -77,43 +77,43 @@ Writing a program to produce required behavior is not good enough for a full sco
 | Non-redundant | When 2 or more places inside a program need to perform the same activity, is that activity defined as a function and called as such from where it is needed? |
 | Spelling | Are user-defined identifiers free of spelling errors? Are comments and other documentation free of spelling and grammatical errors? |
 
-\* Keep in mind that tabs display differently in different viewing and editing tools. This is a problem if you mix spaces with tabs to achieve indentation. If you use tabs, then make sure that you do not use spaces anywhere in your code to achieve indentation.
-
-Grading
+## Grading
 
 Labs and exams have point values, which are shown on the course schedule. Your percentage score will be computed by dividing the total of all points earned by the total possible points. The normal scale will be used to assign a letter grade.
 
-Percent	Grade
-95 - 100	A
-90 - 94	A-
-87 - 89	B+
-84 - 86	B
-80 - 83	B-
-77 - 79	C+
-74 - 76	C
-70 - 73	C-
-67 - 69	D+
-64 - 66	D
-60 - 63	D-
-0 - 59	F
-Learning Outcomes
+|  Percent | Grade |
+|----------|-------|
+| 95 - 100 | A     |
+| 90 - 94  | A-    |
+| 87 - 89  | B+    |
+| 84 - 86  | B     |
+| 80 - 83  | B-    |
+| 77 - 79  | C+    |
+| 74 - 76  | C     |
+| 70 - 73  | C-    |
+| 67 - 69  | D+    |
+| 64 - 66  | D     |
+| 60 - 63  | D-    |
+| 0 - 59   | F     |
+
+## Learning Outcomes
 
 This course is designed to contribute to the following learning outcomes.
 
-a) An ability to apply knowledge of computing and mathematics appropriate to the discipline. 
-b) An ability to analyze a problem, and identify and define the computing requirements appropriate to its solution. 
-c) An ability to design, implement, and evaluate a computer-based system, process, component, or program to meet desired needs. 
-i) An ability to use current techniques, skills, and tools necessary for computing practice. 
-k) An ability to apply design and development principles in the construction of software systems of varying complexity.
+a) An ability to apply knowledge of computing and mathematics appropriate to the discipline. <br>
+b) An ability to analyze a problem, and identify and define the computing requirements appropriate to its solution.  <br>
+c) An ability to design, implement, and evaluate a computer-based system, process, component, or program to meet desired needs.  <br>
+i) An ability to use current techniques, skills, and tools necessary for computing practice.  <br>
+k) An ability to apply design and development principles in the construction of software systems of varying complexity. <br>
 
-Students with disabilities
+## Students with disabilities
 
 If you are in need of an accommodation for a disability in order to participate in this class, please let me know as soon as possible, and also contact Services to Students with Disabilities at UH-183, (909)537-5238. You are advised to establish a buddy system and alternate in the class if you require assistance in the event of an emergency. Individuals with disabilities should prepare for an emergency ahead of time by instructing a classmate and the instructor.
 
-Academic Regulations and Procedures
+## Academic Regulations and Procedures
 
 See the CSUSB Bulletin of Courses for the University's policies on course withdrawal, cheating, and plagiarism.
 
-Computer Science and Engineering Club
+## Computer Science and Engineering Club
 
 The Computer Science and Engineering Club is a student-run organization that uses a combination of email and campus meetings to plan events, ask and answer technical questions, post job and internship openings, and discuss other topics of interest to computing majors at CSUSB. Club-sponsored events include seminars, workshops, tutoring and fun activities.

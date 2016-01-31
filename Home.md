@@ -39,7 +39,8 @@ Adjust point values in assingments
 * [[Arrays]]
 * [[Classes]]
 * [[Vectors]]
-* [[Searching and Sorting]]
+* [[Searching]]
+* [[Sorting]]
 * [[Application Development]]
    * Learn how to solve programming problems with classes.
 * [[Application Development]]

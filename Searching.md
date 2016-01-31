@@ -1,7 +1,7 @@
 ## Learning Objectives for this Assignment
 
-# Learn how to perform a binary search.
-# Understand the running time of binary search as a function of the vector size.
+* Learn how to perform a binary search.
+* Understand the running time of binary search as a function of the vector size.
 
 ## Exercise 1: Linear Search (10 points)
 

@@ -3,6 +3,10 @@
 * Learn how to use vectors.
 * Learn how to write algorithms that perform sequential (linear) processing.
 
+## Assignment Folder
+
+Place source code files for this assignment in a folder named _vectors_ within your Cloud9 workspace. The files should be named as _ex1.cpp_ for exercise 1, _ex2.cpp_ for exercise 2, and so on.
+
 ## Exercise 1: Finding the maximum value (5 points)
 
 ~~~
@@ -86,3 +90,4 @@ vector<int> flatten(int a[100][200]);
 Write a function named flatten that takes a 2-dimensional array of integers with 100 rows and 200 columns and returns a vector that contains all of the array's elements. Copy the values a row at a time. In other words, first copy row 0 into the vector, then row 1, then row 2, and so on. The declaration of flatten is given above.
 
 You don't need to write test code for this problem.
+

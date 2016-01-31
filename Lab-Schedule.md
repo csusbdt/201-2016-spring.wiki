@@ -1,5 +1,3 @@
-## Lab Schedule
-
 * [[Command Line]]
 * [[Basics]]
 * [[Algorithms]]

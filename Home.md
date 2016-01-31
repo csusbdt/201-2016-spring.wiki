@@ -18,17 +18,28 @@ Adjust point values in assingments
 * [C++ tutorial](http://www.cplusplus.com/doc/tutorial/) 
 * [Standard C++ Library reference](http://www.cplusplus.com/reference/)
 
-## Lecture Topics and Reading
+## Reading
 
-### Command Line
-
-* Learn how to work from the Linux command line.
-* Learn a simple approach to compile and run console programs written in C++.
-* Develop a basic understanding of computer hardware and software.
-
-* Read [Compilers](http://www.cplusplus.com/doc/tutorial/introduction/) 
-* Read [Structure of a Program](http://www.cplusplus.com/doc/tutorial/program_structure/)
-
+* [Compilers](http://www.cplusplus.com/doc/tutorial/introduction/) 
+* [Structure of a Program](http://www.cplusplus.com/doc/tutorial/program_structure/)
+* [Variables and Types](http://www.cplusplus.com/doc/tutorial/variables/)
+* [Constants](http://www.cplusplus.com/doc/tutorial/constants/)
+* [Operators](http://www.cplusplus.com/doc/tutorial/operators/)
+* [Basic Input/Output](http://www.cplusplus.com/doc/tutorial/basic_io/)
+* [Statements and Flow Control]()
+* [Functions]()
+* [Overloads and Templates](file:///Users/davidturner/csusbdt.github.com/201b/index.html)
+* [Name Visibility](file:///Users/davidturner/csusbdt.github.com/201b/index.html)
+* [Arrays](file:///Users/davidturner/csusbdt.github.com/201b/index.html)
+* [Character Sequences](file:///Users/davidturner/csusbdt.github.com/201b/index.html)
+* [Pointers](file:///Users/davidturner/csusbdt.github.com/201b/index.html)
+* [Dynamic Memory](file:///Users/davidturner/csusbdt.github.com/201b/index.html)
+* [Data Structures](file:///Users/davidturner/csusbdt.github.com/201b/index.html)
+* [Other data types](file:///Users/davidturner/csusbdt.github.com/201b/index.html) Omit unions
+* [Classes I](file:///Users/davidturner/csusbdt.github.com/201b/index.html)
+* [Special Members](file:///Users/davidturner/csusbdt.github.com/201b/index.html)
+* [Type Conversions](file:///Users/davidturner/csusbdt.github.com/201b/index.html)
+* [Preprocessor Directives](file:///Users/davidturner/csusbdt.github.com/201b/index.html)
 
 ## Lab Schedule
 

@@ -14,38 +14,40 @@ Textbook: Online, see [[Reading]]
 Instructor: Dr. David Turner
 Email: dturner@csusb.edu
 Office hours: JB 340, Mon. 3:30 - 5:30, Wed 3:30 - 5:30
-Website: 
+Website: https://github.com/csusbdt/201-2016-spring/wiki/
 ~~~
 
 ## Course Format
 
-You should carefully study the first 6 chapters of the textbook or the same material from an equivalent introductory book on C++. During our weekly lab sessions, you will perform activities to improve your understanding of the material presented in lecture and in the textbook. I will assign programming problems that you will complete inside and outside of lab. There will be 2 exams and a final exam.
+In lecture, I will cover the material in the course [[Reading]]. During our weekly lab sessions, you will perform activities to improve your understanding of some of the material presented in lecture. I will assign programming problems that you will complete inside and outside of lab. There will be 2 exams and a final exam.
 
-All required work is detailed in the course schedule, which is published on the Web. I will announced in class or by email changes to required work, points, deadlines and exam dates.
+All required work is detailed in the course website. I will announced in class or by email changes to required work, points, deadlines and exam dates.
 
 I encourage you to collaborate with other students to complete the labs and assignments. However, you must submit assigned work individually and you are required to understand what you submit. I will use exams and a final exam to assess your understanding of submitted work for labs and assignments.
 
-Course Goals
+## Course Goals
 
-Students will learn how to write programs in the C++ language.
-Students will improve computational thinking skills, which can be used to solve a wide range of problems.
-Learning Objectives
+* Students will learn how to write programs in the C++ language.
+* Students will improve computational thinking skills, which can be used to solve a wide range of problems.
 
-Learn how to devise algorithms that solve computing problems.
-Learn about primitive data types.
-Learn about user-defined data types.
-Learn about flow control constructs.
-Learn about functions.
-Learn about arrays and vectors.
-Learn how to compile code into executable files.
-Learn how to use the Linux command line interface.
-Assignments/Labs
+## Learning Objectives
 
-DEADLINE: Lab assignments are due the Friday following the day of the lab.
+* Learn how to devise algorithms that solve computing problems.
+* Learn about primitive data types.
+* Learn about user-defined data types.
+* Learn about flow control constructs.
+* Learn about functions.
+* Learn about arrays and vectors.
+* Learn how to compile code into executable files.
+* Learn how to use the Linux command line interface.
 
-In this course, you will complete a sequence of assignments, which I also refer to as labs. These assignments involve research, programming and problem solving. You will produce source code for each assignment. Source code is text that are in files. For each assingment, you will create a folder inside a Cloud9 workspace and place the source code files for the assingment in the assignment folder. The assignments can be completed using a Web browser with an Internet connection. If you don't own a computer or have an Internet connection, then you can work in lab computers in JB 359, JB 358 and JB 360.
+## Assignments/Labs
 
-IMPORTANT: Programs submitted with compilation errors receive no credit.
+__DEADLINE:__ Lab assignments are due the Friday following the day of the lab.
+
+In this course, you will complete a sequence of assignments, which I also refer to as labs. These assignments involve research, programming and problem solving. You will produce source code for each assignment. Source code is text that are in files. For each assignment, you will create a folder inside a Cloud9 workspace and place the source code files for the assignment in the assignment folder. The assignments can be completed using a Web browser with an Internet connection. If you don't own a computer or have an Internet connection, then you can work in lab computers in JB 359, JB 358 and JB 360.
+
+__IMPORTANT:__ Programs submitted with compilation errors receive no credit.
 
 Programs that are incorrect or do not solve the stated problem will lose some or all points.
 
@@ -57,22 +59,25 @@ You should do the programming assignments on your own without copying code from 
 
 Writing a program to produce required behavior is not good enough for a full score in this class; you must also write code that is readable by humans. Program readability is important because real­world programs are read over and over again in the process of fixing bugs and adding new functionality. Program readability will be evaluated according to the following set of criteria.
 
-Readability Criteria for Source Code
-Criterion	Description
-Organization	Is source code well organized?
-Cleanliness	Have unnecessary variables and logic been removed from the code?
-Logical indentation	Does indentation show logical structure?
-Consistent indentation	Does indentation follow a consistent policy?
-Portable indentation	If tabs are used for indentation, are they used everywhere instead of spaces?*
-Logical spacing	Does spacing show logical structure?
-Consistent spacing	Does spacing follow a consistent policy?
-Expressive and clear naming	Do variables, functions and classes have names that clearly express their purpose in the program?
-Clear responsibilities	Are responsibilities of functions and classes clear and consistent with their names? Is the code structured to avoid reliance on side effects produced by functions?
-Necessary comments	Are comments included when needed?
-Unnecessary comments	Are superfluous comments omitted?
-Nonredundant	When 2 or more places inside a program need to perform the same activity, is that activity defined as a function and called as such from where it is needed?
-Spelling	Are user-defined identifiers free of spelling errors? Are comments and other documentation free of spelling and grammatical errors?
-* Keep in mind that tabs display differently in different viewing and editing tools. This is a problem if you mix spaces with tabs to achieve indentation. If you use tabs, then make sure that you do not use spaces anywhere in your code to achieve indentation.
+## Readability Criteria for Source Code
+
+| Criterion | Description |
+|-----------|-------------|
+| Organization | Is source code well organized? |
+| Cleanliness | Have unnecessary variables and logic been removed from the code? |
+| Logical indentation | Does indentation show logical structure? |
+| Consistent indentation | Does indentation follow a consistent policy? |
+| Portable indentation | If tabs are used for indentation, are they used everywhere instead of spaces?* |
+| Logical spacing | Does spacing show logical structure? |
+| Consistent spacing | Does spacing follow a consistent policy? |
+| Expressive and clear naming | Do variables, functions and classes have names that clearly express their purpose in the program? |
+| Clear responsibilities | Are responsibilities of functions and classes clear and consistent with their names? Is the code structured to avoid reliance on side effects produced by functions? |
+| Necessary comments | Are comments included when needed? |
+| Unnecessary comments | Are superfluous comments omitted? |
+| Non-redundant | When 2 or more places inside a program need to perform the same activity, is that activity defined as a function and called as such from where it is needed? |
+| Spelling | Are user-defined identifiers free of spelling errors? Are comments and other documentation free of spelling and grammatical errors? |
+
+\* Keep in mind that tabs display differently in different viewing and editing tools. This is a problem if you mix spaces with tabs to achieve indentation. If you use tabs, then make sure that you do not use spaces anywhere in your code to achieve indentation.
 
 Grading
 

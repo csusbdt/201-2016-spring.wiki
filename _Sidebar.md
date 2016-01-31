@@ -1,4 +1,4 @@
-* [[Syllabus]]
-* [[Lab Schedule]]
-* [[Reading]]
 * [[Home]]
+* [[Syllabus]]
+* [[Reading]]
+* [[Lab Schedule]]

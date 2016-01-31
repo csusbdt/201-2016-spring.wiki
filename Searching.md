@@ -3,6 +3,10 @@
 * Learn how to perform a binary search.
 * Understand the running time of binary search as a function of the vector size.
 
+## Assignment Folder
+
+Place source code files for this assignment in a folder named _searching_ within your Cloud9 workspace. The files should be named as _ex1.cpp_ for exercise 1, _ex2.cpp_ for exercise 2, and so on.
+
 ## Exercise 1: Linear Search (10 points)
 
 ~~~

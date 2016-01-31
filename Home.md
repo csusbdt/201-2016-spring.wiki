@@ -41,16 +41,5 @@ Adjust point values in assingments
 * [Type Conversions](http://www.cplusplus.com/doc/tutorial/typecasting/)
 * [Preprocessor Directives](http://www.cplusplus.com/doc/tutorial/preprocessor/)
 
-## Lab Schedule
 
-* [[Command Line]]
-* [[Basics]]
-* [[Algorithms]]
-* [[Functions]]
-* [[Arrays]]
-* [[Classes]]
-* [[Vectors]]
-* [[Searching]]
-* [[Sorting]]
-* [[Application Development]]
    * Learn how to solve programming problems with classes.

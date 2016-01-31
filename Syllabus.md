@@ -1,19 +1,21 @@
+~~~
 Course: CSE 201 Introduction to Computer Science I
 School: CSUSB
 Quarter: Spring 2016
 Prerequisites: Some exposure to programming
 Lecture: 
-> Mon 12:00 - 1:15, JB 113
-> Wed 12:00 - 1:15, JB 113
+   Mon 12:00 - 1:15, JB 113
+   Wed 12:00 - 1:15, JB 113
 Lab A:
-> Mon 1:30 - 3:20, JB 359
+   Mon 1:30 - 3:20, JB 359
 Lab B:
-> Wed 1:30 - 3:20, JB 359
-Textbook: Big C++, Second edition by Kay Horstmann and Timothy Budd (or other equivalent book)
+   Wed 1:30 - 3:20, JB 359
+Textbook: Online, see [[Reading]]
 Instructor: Dr. David Turner
 Email: dturner@csusb.edu
 Office hours: JB 340, Mon. 3:30 - 5:30, Wed 3:30 - 5:30
 Website: 
+~~~
 
 ## Course Format
 

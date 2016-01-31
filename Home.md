@@ -43,4 +43,3 @@ Adjust point values in assingments
 * [[Sorting]]
 * [[Application Development]]
    * Learn how to solve programming problems with classes.
-* [[Application Development]]

@@ -6,7 +6,8 @@
 
 # TODO:
 
-Adjust point values in assignments<br>Gradesheet
+* Adjust point values in assignments
+* Create a gradesheet
 
 ## References
 

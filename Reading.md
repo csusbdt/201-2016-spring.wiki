@@ -1,3 +1,5 @@
+## Reading Assignments
+
 * [Compilers](http://www.cplusplus.com/doc/tutorial/introduction/) 
 * [Structure of a Program](http://www.cplusplus.com/doc/tutorial/program_structure/)
 * [Variables and Types](http://www.cplusplus.com/doc/tutorial/variables/)
@@ -18,3 +20,8 @@
 * [Special Members](http://www.cplusplus.com/doc/tutorial/classes2/)
 * [Type Conversions](http://www.cplusplus.com/doc/tutorial/typecasting/)
 * [Preprocessor Directives](http://www.cplusplus.com/doc/tutorial/preprocessor/)
+
+## References
+
+* [C++ tutorial](http://www.cplusplus.com/doc/tutorial/) 
+* [Standard C++ Library reference](http://www.cplusplus.com/reference/)

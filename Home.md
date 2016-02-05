@@ -4,7 +4,7 @@
 * [[Reading]]
 * [[Lab Schedule]]
 
-# TODO:
+## TODO:
 
 * Adjust point values in assignments
 * Create a gradesheet

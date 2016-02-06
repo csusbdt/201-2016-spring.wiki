@@ -43,7 +43,7 @@ Suppose a vector v contains a sequence of integers ordered from lowest to highes
 
 Write test code that thoroughly tests the function. The test code should use assertions.
 
-Exercise 5: Counting occurrences (5 points)
+## Exercise 5: Counting occurrences (5 points)
 
 ~~~
 int countOccurrences(const vector<int> & v, int k);
@@ -53,7 +53,7 @@ Implement the function countOccurrences whose declaration appears above. The fir
 
 Write test code that thoroughly tests the function. The test code should use assertions.
 
-Exercise 6: Identical Vectors (5 points)
+## Exercise 6: Identical Vectors (5 points)
 
 ~~~
 bool areIdentical(const vector<int> & a, const vector<int> & b);

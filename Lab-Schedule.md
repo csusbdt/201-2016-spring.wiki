@@ -7,6 +7,6 @@
 | [[Arrays]]       |  May 6   |
 | [[Classes]]      |  May 13  |
 | [[Vectors]]      |  May 20  |
-| [[Searching]]    |  May 29  |
-| [[Sorting]]      |  Jun 9   |
-| [[Application Development]] |  Jun 16 |
+| [[Searching]]    |  May 27  |
+| [[Sorting]]      |  Jun 7   |
+| [[Application Development]] |  Jun 14 |

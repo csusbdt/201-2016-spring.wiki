@@ -6,7 +6,7 @@
 
 Place source code files for this assignment in a folder named _application_ within your Cloud9 workspace.
 
-## Exercise 1: Tic Tac Toe (60 points)
+## Exercise 1: Tic Tac Toe (20 points)
 
 Write a console program that plays Tic Tac Toe with the user.
 

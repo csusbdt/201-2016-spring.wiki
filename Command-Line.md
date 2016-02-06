@@ -62,7 +62,7 @@ Doing the work in this course on a Windows computer is more complicated than the
 
 If you want to do the assignments in this course directly on a Windows computer, there are several free alternatives. One alternative is to use the student edition of Visual Studio called Visual Studio Express (for desktop development). Another alternative is to use an open source development system such as CodeBlocks or other IDE. You can also install MinGW and work in a UNIX-like environment from the command line.
 
-## Learn the Command Line Interface
+## Learn the Command Line Interface (20 points)
 
 Complete the interactive [Codecademy command line tutorial](https://www.codecademy.com/en/courses/learn-the-command-line). You will need to create a free account with Codecademy for this purpose.
 
@@ -82,7 +82,7 @@ then you can not run programs that create windows, because the ssh program only 
 
 Nano is easier to understand than vi, but vi is the traditional text editor that comes pre-installed on practically all UNIX-like operating systems. For this reason, vi is an important tool for system administrators.
 
-### Experience Working with C++
+### Experience Working with C++ (20 points)
 
 This section explains how to write, compile and run a simple C++ console program from the Linux command line. When the program runs, it prints _hello_.
 

@@ -5,12 +5,6 @@
 * [[Assignment Schedule]]
 * [Grade Sheet](https://docs.google.com/spreadsheets/d/1Xf6ujJCDmrVAiWVpSIfR4jhOW2N76i1KuyZiYtv-FMQ/pubhtml?gid=1&single=true)
 
-## TODO:
-
-* Adjust point values in assignments
-* Create a gradesheet
-* Create schedule of exams
-
 ## Lectures
 
 |  Date  |   Notes   |

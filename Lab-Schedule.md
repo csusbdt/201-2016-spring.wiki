@@ -1,5 +1,8 @@
-* [[Command Line]]
-* [[Basics]]
+|    Assignment    | Deadline |
+|------------------|----------|
+| [[Command Line]] |  Apr 8   |
+| [[Basics]]       |  Apr 15  |
+
 * [[Algorithms]]
 * [[Functions]]
 * [[Arrays]]

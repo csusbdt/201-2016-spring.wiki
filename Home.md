@@ -2,12 +2,11 @@
 
 * [[Syllabus]]
 * [[Reading]]
-* [[Lab Schedule]]
+* [[Assignment Schedule]]
 
 ## TODO:
 
 * Adjust point values in assignments
 * Create a gradesheet
-* Specify lab deadlines
 * Create schedule of exams
 

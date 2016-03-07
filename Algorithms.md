@@ -35,39 +35,36 @@ Develop 8 test cases and verify that your program runs correctly for them. The t
 
 Include a description of your test cases in a multi-line comment near the top of your source code. Make sure the comment is nicely organized and easy to read and understand.
 
-## Exercise 4: Generating random colors (10 points)
 
-Write a program that generates a different list of 100 random RGB color values using hexadecimal notation. The program should write something like the following into cout.
+## Exercise 1: Detecting prime numbers with functions (10 points)
 
-~~~
-324AF3
-6A3125
-... 98 additional RGB values
-~~~
-
-To solve this problem you need to generate strings with 6 characters where each character is randomly chosen from the following set of symbols.
+Implement a function that takes an integer value and returns true if the integer is a prime number and false otherwise. The function should have the following signature.
 
 ~~~
-{ '0', '1', '2', '3', '4', '5', '6', '7', '8', '9', 'A', 'B', 'C', 'D', 'E', 'F' }
+bool is_prime(int n)
 ~~~
 
-To make the choice random, you need to use the modulo operator (%). Specifically, use the expression rand()%16 to get a random integer between 0 and 15.
+Use an assert statement inside the function to check the precondition that n is greater than one.
 
-You are required to solve this problem by defining a loop within a loop. In fact, with the language features of C++ covered until this point, the solution to this problem requires a loop within a loop. If you know how to solve the problem without a nested loop, then you are required to solved it with a nested loop anyway, because learning how to write nested loops is the main learning objective of this exercise.
-
-The program should generate a different list of color values each times it runs. To get this result, you need to seed the random number generator with a new value each time the program runs. One easy way to do this is to use the current time in seconds as a seed value. The following code shows how to do this.
+Include the function in a console program that calls the is_prime function with a range of values that test several common cases as well as the boundary cases. Use an assert statement for each test case. For example, the following tests that the function returns false for the value 100.
 
 ~~~
-#include <cstdlib>
-
-...
-
-main()
-{
-    srand(time(0));
-
-...
+assert(!is_prime(100));
 ~~~
+
+You need to include the cassert header in your code in order to use the assert function.
+
+~~~
+#include <cassert>
+~~~
+
+## Exercise 2: Listing prime numbers with functions (10 points)
+
+In the previous lab, you wrote a console application that computes and displays all the prime numbers inclusively between 2 and a number entered by the user. Write a program that has the same inputs and outputs as this previous exercise, but this time use the is_prime function you developed in the previous problem to simplify your code. Specifically, replace the inner loop by a call to is_prime so that your new program uses a single loop inside the main function rather than a loop nested within another loop.
+
+## Exercise 3: Listing random colors with functions (10 points)
+
+Re-organize the code in your solution to Listing random colors problem of the previous lab so that generation of a random color string is performed in a function. Use functions to remove any nested loops (loops within loops) that are in your code.
 
 ## Submit Your Work
 

@@ -19,12 +19,7 @@
 
 |  Date  |   Notes   |
 |--------|-----------|
-| Apr 4  | [Compilers](http://www.cplusplus.com/doc/tutorial/introduction/)<br> 
-           [Structure of a Program](http://www.cplusplus.com/doc/tutorial/program_structure/)<br>
-           [Variables and Types](http://www.cplusplus.com/doc/tutorial/variables/)<br>
-           [Constants](http://www.cplusplus.com/doc/tutorial/constants/)<br>
-           [Operators](http://www.cplusplus.com/doc/tutorial/operators/)
-                     |
+| Apr 4  | [Compilers](http://www.cplusplus.com/doc/tutorial/introduction/)<br> [Structure of a Program](http://www.cplusplus.com/doc/tutorial/program_structure/)<br> [Variables and Types](http://www.cplusplus.com/doc/tutorial/variables/)<br> [Constants](http://www.cplusplus.com/doc/tutorial/constants/)<br> [Operators](http://www.cplusplus.com/doc/tutorial/operators/) |
 | Apr 6  |           |
 | Apr 11 |           |
 | Apr 13 |           |

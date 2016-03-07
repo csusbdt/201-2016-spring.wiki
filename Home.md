@@ -20,7 +20,7 @@
 |  Date  |   Notes   |
 |--------|-----------|
 | Apr 4  | [Compilers](http://www.cplusplus.com/doc/tutorial/introduction/)<br> [Structure of a Program](http://www.cplusplus.com/doc/tutorial/program_structure/)<br> [Variables and Types](http://www.cplusplus.com/doc/tutorial/variables/)<br> [Constants](http://www.cplusplus.com/doc/tutorial/constants/)<br> [Operators](http://www.cplusplus.com/doc/tutorial/operators/) |
-| Apr 6  |           |
+| Apr 6  | [Basic Input/Output](http://www.cplusplus.com/doc/tutorial/basic_io/)<br> [Statements and Flow Control](http://www.cplusplus.com/doc/tutorial/control/) |
 | Apr 11 |           |
 | Apr 13 |           |
 | Apr 18 |           |
@@ -41,3 +41,18 @@
 | Jun 8  |           |
 | Jun 13 |           |
 | Jun 15 | Final Exam |
+
+
+* [Functions](http://www.cplusplus.com/doc/tutorial/functions/)
+* [Overloads and Templates](http://www.cplusplus.com/doc/tutorial/functions2/)
+* [Name Visibility](http://www.cplusplus.com/doc/tutorial/namespaces/)
+* [Arrays](http://www.cplusplus.com/doc/tutorial/arrays/)
+* [Character Sequences](http://www.cplusplus.com/doc/tutorial/ntcs/)
+* [Pointers](http://www.cplusplus.com/doc/tutorial/pointers/)
+* [Dynamic Memory](http://www.cplusplus.com/doc/tutorial/dynamic/)
+* [Data Structures](http://www.cplusplus.com/doc/tutorial/structures/)
+* [Other data types](http://www.cplusplus.com/doc/tutorial/other_data_types/) Omit unions
+* [Classes I](http://www.cplusplus.com/doc/tutorial/classes/)
+* [Special Members](http://www.cplusplus.com/doc/tutorial/classes2/)
+* [Type Conversions](http://www.cplusplus.com/doc/tutorial/typecasting/)
+* [Preprocessor Directives](http://www.cplusplus.com/doc/tutorial/preprocessor/)

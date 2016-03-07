@@ -22,6 +22,7 @@ main() {
     cout << "The area of rectangle foo is: " << foo.area() << endl;
     cout << "The area of rectangle bar is: " << bar.area() << endl;
 }
+~~~
 
 ## Exercise 2: A number class (20 points)
 

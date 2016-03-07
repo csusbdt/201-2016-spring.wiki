@@ -5,7 +5,10 @@
 * Learn how to compare integers, floating point numbers and strings.
 * Learn how to write loops and use them to solve problems.
 * Learn about nested branches and nested loops.
-# Learn how to define test cases.
+* Learn how to define test cases.
+* Learn how to implement and call functions.
+* Understand the concept of scope.
+* Understand how to test programs, including the concepts of unit testing, boundary cases and test coverage.
 
 ## Assignment Folder
 

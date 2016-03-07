@@ -1,3 +1,5 @@
+# THIS ASSIGNMENT REMOVED FROM COURSE
+
 ## Learning Objectives for this Assignment
 
 * Learn how to implement and call functions.

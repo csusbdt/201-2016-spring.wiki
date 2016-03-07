@@ -24,10 +24,10 @@
 | Apr 11 | [Functions](http://www.cplusplus.com/doc/tutorial/functions/) |
 | Apr 13 | [Overloads and Templates](http://www.cplusplus.com/doc/tutorial/functions2/) |
 | Apr 18 | [Name Visibility](http://www.cplusplus.com/doc/tutorial/namespaces/) |
-| Apr 20 |           |
-| Apr 25 | Exam 1    |
-| Apr 27 | [Arrays](http://www.cplusplus.com/doc/tutorial/arrays/) |
-| May 2  | [Character Sequences](http://www.cplusplus.com/doc/tutorial/ntcs/) |
+| Apr 20 | [Arrays](http://www.cplusplus.com/doc/tutorial/arrays/) |
+| Apr 25 | [Character Sequences](http://www.cplusplus.com/doc/tutorial/ntcs/) |
+| Apr 27 |          |
+| May 2  | Exam 1   |
 | May 4  | [Pointers](http://www.cplusplus.com/doc/tutorial/pointers/) |
 | May 9  | [Dynamic Memory](http://www.cplusplus.com/doc/tutorial/dynamic/) |
 | May 11 | [Data Structures](http://www.cplusplus.com/doc/tutorial/structures/)<br> [Other data types](http://www.cplusplus.com/doc/tutorial/other_data_types/) Omit unions |

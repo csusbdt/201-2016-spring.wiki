@@ -18,10 +18,10 @@ Implement a function that searches for a given value k in an array of integers. 
 ## Exercise 2: Binary search (10 points)
 
 ~~~
-bool binarySearch(const vector<int> & v, int k);
+bool binarySearch(int a[], int size, int k);
 ~~~
 
-Write a function called binarySearch that finds an occurrence of an integer k in a vector v using binary search. The function signature is given above. Write your own implementation of binary search; do not use the search function available in the C++ standard library.
+Write a function called binarySearch that finds an occurrence of an integer _k_ in an array _a_ using binary search. The function signature is given above. Write your own implementation of binary search; do not use the search function available in the C++ standard library.
 
 Binary search assumes that the sequence of values (stored in a vector in our case) is either non-decreasing or non-increasing. Assume that the vector passed into binarySearch is non-decreasing, which means that each value beyond the first is either equal to or greater than the previous value.
 

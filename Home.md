@@ -8,11 +8,11 @@
 | [[Basics]]       |  Apr 15  | L2         |
 | [[Algorithms]]   |  Apr 22  | L3         |
 | [[Arrays]]       |  Apr 29  | L4         |
-| [[Functions]]    |  May 6   | L5         |
-| [[Classes]]      |  May 13  | L6         |
-| [[Vectors]]      |  May 20  | L7         |
-| [[Searching]]    |  May 27  | L8         |
-| [[Sorting]]      |  Jun 7   | L9         |
+| [[Vectors]]      |  May 6   | L5         |
+| [[Searching]]    |  May 13  | L6         |
+| [[Sorting]]      |  May 20  | L7         |
+| [[Classes]]      |  May 27  | L8         |
+| [[Functions]]    |  Jun 7   | L9         |
 | [[Application Development]] | Jun 14 | L10 |
 
 ## Lectures
@@ -26,18 +26,18 @@
 | Apr 18 | [Name Visibility](http://www.cplusplus.com/doc/tutorial/namespaces/) |
 | Apr 20 | [Arrays](http://www.cplusplus.com/doc/tutorial/arrays/) |
 | Apr 25 | [Character Sequences](http://www.cplusplus.com/doc/tutorial/ntcs/) |
-| Apr 27 |          |
+| Apr 27 | [Pointers](http://www.cplusplus.com/doc/tutorial/pointers/)         |
 | May 2  | Exam 1   |
-| May 4  | [Pointers](http://www.cplusplus.com/doc/tutorial/pointers/) |
-| May 9  | [Dynamic Memory](http://www.cplusplus.com/doc/tutorial/dynamic/) |
-| May 11 | [Data Structures](http://www.cplusplus.com/doc/tutorial/structures/)<br> [Other data types](http://www.cplusplus.com/doc/tutorial/other_data_types/) Omit unions |
-| May 16 | [Classes I](http://www.cplusplus.com/doc/tutorial/classes/) |
-| May 18 | [Special Members](http://www.cplusplus.com/doc/tutorial/classes2/) |
+| May 4  | [Dynamic Memory](http://www.cplusplus.com/doc/tutorial/dynamic/) |
+| May 9  | [Data Structures](http://www.cplusplus.com/doc/tutorial/structures/)<br> [Other data types](http://www.cplusplus.com/doc/tutorial/other_data_types/) Omit unions |
+| May 11 | [Classes I](http://www.cplusplus.com/doc/tutorial/classes/) |
+| May 16 | [Special Members](http://www.cplusplus.com/doc/tutorial/classes2/) |
+| May 18 | [Type Conversions](http://www.cplusplus.com/doc/tutorial/typecasting/) |
 | May 23 | Exam 2    |
-| May 25 | [Type Conversions](http://www.cplusplus.com/doc/tutorial/typecasting/) |
+| May 25 | [Preprocessor Directives](http://www.cplusplus.com/doc/tutorial/preprocessor/) |
 | May 30 | Holiday   |
 | Jun 1  |           |
-| Jun 6  | [Preprocessor Directives](http://www.cplusplus.com/doc/tutorial/preprocessor/) |
+| Jun 6  |           |
 | Jun 8  |           |
 | Jun 13 |           |
 | Jun 15 | Final Exam |

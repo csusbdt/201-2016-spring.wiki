@@ -78,7 +78,7 @@ int main(int argc, char * argv[])
 Your solution to this exercise should contain the following three files.
 
 ~~~
-ex1.cpp     contains the test code given above
+ex2.cpp     contains the test code given above
 Number.h    contains the Number class declaration
 Number.cpp  contains the implementation of the constructor and isPrime
 ~~~

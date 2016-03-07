@@ -2,6 +2,7 @@
 
 * Learn how to use vectors and arrays.
 * Learn how to write algorithms that perform sequential (linear) processing.
+* Learn about reference parameters.
 
 ## Assignment Folder
 
@@ -37,7 +38,7 @@ Implement the function isAllZeros that uses a loop nested inside another loop to
 
 Write test code that thoroughly tests the function. The test code should use assertions.
 
-## Exercise 4: Identical Vectors (5 points)
+## Exercise 4: Identical Arrays (5 points)
 
 ~~~
 bool areIdentical(int a[], int b[], int len);
@@ -47,7 +48,7 @@ Write a predicate function that checks whether two arrays are identical (contain
 
 Write test code that tests every statement in the function. Use assertions in your test code.
 
-## Exercise 5: Unlucky Vectors (5 points)
+## Exercise 5: Unlucky Arrays (5 points)
 
 ~~~
 bool isUnlucky(int a[], int len);
@@ -55,7 +56,7 @@ bool isUnlucky(int a[], int len);
 
 Implement a function that determines if the unlucky number 13 appears in an array. The function returns true if 13 appears in the array at least once; otherwise it returns false. Write test code that tests every statement in the function. Use assertions in your test code.
 
-## Exercise 6: Ordered Vectors (5 points)
+## Exercise 6: Ordered Arrays (5 points)
 
 ~~~
 bool isStrictlyIncreasing(int a[], int len);

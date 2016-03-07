@@ -29,7 +29,7 @@
 | Apr 27 | [Pointers](http://www.cplusplus.com/doc/tutorial/pointers/)         |
 | May 2  | Exam 1: covers up to and including arrays   |
 | May 4  | [Dynamic Memory](http://www.cplusplus.com/doc/tutorial/dynamic/) |
-| May 9  | [Data Structures](http://www.cplusplus.com/doc/tutorial/structures/)<br> [Other data types](http://www.cplusplus.com/doc/tutorial/other_data_types/) Omit unions |
+| May 9  | [Data Structures](http://www.cplusplus.com/doc/tutorial/structures/)<br> [Other data types](http://www.cplusplus.com/doc/tutorial/other_data_types/) (omit unions) |
 | May 11 | [Classes I](http://www.cplusplus.com/doc/tutorial/classes/) |
 | May 16 | [Special Members](http://www.cplusplus.com/doc/tutorial/classes2/) |
 | May 18 | [Type Conversions](http://www.cplusplus.com/doc/tutorial/typecasting/) |

@@ -36,8 +36,8 @@
 | May 23 | [[Exam 2]]    |
 | May 25 | [Preprocessor Directives](http://www.cplusplus.com/doc/tutorial/preprocessor/) |
 | May 30 | Holiday   |
-| Jun 1  | TBA       |
-| Jun 6  | TBA       |
-| Jun 8  | TBA       |
-| Jun 13 | TBA       |
+| Jun 1  | Application development       |
+| Jun 6  | Application development       |
+| Jun 8  | Application development       |
+| Jun 13 | Application development       |
 | Jun 15 | Final Exam |

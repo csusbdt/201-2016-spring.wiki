@@ -13,7 +13,7 @@ Place source code files for this assignment in a folder named _classes_ within y
 
 ### Exercise 1: A Rectangle Class (20 points)
 
-Provide an implementation of a Rectangle class.  The class should be useable in the following program.  Include this program in your submitted work.
+Provide an implementation of a Rectangle class.  The class should be useable in the following program.  Include this program in your submitted work.  The Rectangle class definition and main function should be in a single file named _ex1.cpp._
 
 ~~~
 main() {

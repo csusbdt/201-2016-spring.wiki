@@ -8,8 +8,8 @@
 | [[Basics]]       |  Apr 15  | L2         |
 | [[Algorithms]]   |  Apr 22  | L3         |
 | [[Arrays]]       |  Apr 29  | L4         |
-| [[Vectors]]      |  May 6   | L5         |
-| [[Searching]]    |  May 13  | L6         |
+| [[Searching]]    |  May 6   | L5         |
+| [[Vectors]]      |  May 13  | L6         |
 | [[Sorting]]      |  May 20  | L7         |
 | [[Classes]]      |  May 27  | L8         |
 | [[Functions]]    |  Jun 7   | L9         |

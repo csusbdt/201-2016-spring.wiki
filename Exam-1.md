@@ -32,35 +32,35 @@ __Figure 4:__
 ?
 ~~~
 
-4) When the code in Figure 3 runs what does it print?
+4) When the code in Figure 4 runs what does it print?
 
 __Figure 5:__
 ~~~
 ?
 ~~~
 
-5) When the code in Figure 3 runs what does it print?
+5) When the code in Figure 5 runs what does it print?
 
 __Figure 6:__
 ~~~
 ?
 ~~~
 
-6) When the code in Figure 3 runs what does it print?
+6) When the code in Figure 6 runs what does it print?
 
 __Figure 7:__
 ~~~
 ?
 ~~~
 
-7) When the code in Figure 3 runs what does it print?
+7) When the code in Figure 7 runs what does it print?
 
 __Figure 8:__
 ~~~
 ?
 ~~~
 
-8) When the code in Figure 3 runs what does it print?
+8) When the code in Figure 8 runs what does it print?
 
 
 

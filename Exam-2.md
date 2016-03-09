@@ -1,3 +1,5 @@
+
+~~~
 +---------------------------------------------------+
 |                                                   |
 |                      Number                       |
@@ -13,6 +15,7 @@
 | + isPrime() : bool                                |
 |                                                   |
 +---------------------------------------------------+
+~~~
 
 Instances of the Number class represent integers. The integer value they represent is passed into the constructor and stored in member variable n. The setValue function takes an integer argument, which it copies into it's private member variable n. The isPrime function returns true if member variable n is prime and false if not prime.
 

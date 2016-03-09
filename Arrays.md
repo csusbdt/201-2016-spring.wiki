@@ -18,7 +18,7 @@ Provide an implementation of the mymaximum function whose declaration is shown a
 
 Write test code that thoroughly tests the function. The test code should use assertions.
 
-Exercise 2: Counting occurrences (5 points)
+## Exercise 2: Counting occurrences (5 points)
 
 ~~~
 int countOccurrences(int a[], int len, int k);

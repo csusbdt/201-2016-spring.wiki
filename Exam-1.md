@@ -66,6 +66,17 @@ cout << i;
 The program should print "prime" when n is prime and "not prime" when n is not prime.
 
 9) Suppose that t is an integer variable. Write code that prints "cool" when t is greater than 40
-and less than 60, and prints "warm" when t is greater than 60 and less than 85. For all other
-values for t, print “don’t go outside”.
+and less than or equal to 60, and prints "warm" when t is greater than 60 and less than or equal to 85. For all other values for t, print "don't go outside".
 
+10) Show the Unix command to display your current location in the file system.
+
+11) Show the Unix command to change the current directory to a folder named sam located in
+your home directory.
+
+12) Suppose that you have a file named main.cpp that is in a folder in your home directory.
+Suppose that this folder is your current directory. Show the Unix command to copy main.cpp to
+your home directory.
+
+13) Show the Unix command to list the contents of a folder in your home directory named lab1.
+
+14) 

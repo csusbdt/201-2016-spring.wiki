@@ -33,45 +33,39 @@ cout << n + 2;
 
 __Figure 4:__
 ~~~
-?
+int i = 5;
+while (i > 0) {
+    i = i - 2;
+}
+cout << i;
 ~~~
 
 4) When the code in Figure 4 runs what does it print?
 
 __Figure 5:__
 ~~~
-?
+cout << 1 / 3 + 1 / 3.0;
 ~~~
 
 5) When the code in Figure 5 runs what does it print?
 
 __Figure 6:__
 ~~~
-?
+int i = 4;
+for (int k = 0; k < 300; ++k) {
+    i = i + 3;
+}
+cout << i;
 ~~~
 
 6) When the code in Figure 6 runs what does it print?
 
-__Figure 7:__
-~~~
-?
-~~~
+7) Write code that prints 220 random integers that are greater than or equal to 0 and strictly less than 200.
 
-7) When the code in Figure 7 runs what does it print?
+8) Suppose that n is an integer greater than 1. Write code that determines whether n is prime.
+The program should print "prime" when n is prime and "not prime" when n is not prime.
 
-__Figure 8:__
-~~~
-?
-~~~
-
-8) When the code in Figure 8 runs what does it print?
-
-
-
-
-
-
-
-?) Suppose that t is an integer variable. Write code that prints "cool" when t is greater than 40
+9) Suppose that t is an integer variable. Write code that prints "cool" when t is greater than 40
 and less than 60, and prints "warm" when t is greater than 60 and less than 85. For all other
-values for t, print “don’t go outside”. 
+values for t, print “don’t go outside”.
+

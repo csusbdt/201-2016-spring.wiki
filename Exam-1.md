@@ -108,3 +108,8 @@ bool areIdentical(int a[], int b[], int len)
 ~~~
 bool isUnlucky(int a[], int len)
 ~~~
+
+20) Write a predicate function called isStrictlyIncreasing that checks whether an array of integers contains values that are in strictly increasing order. A declaration of the function is shown below. The function returns true if the elements are in strictly increasing order; otherwise it returns false. For example, it will return true for (-2, 4, 5, 6, 8) and it will return false for (3, 4, 6, 6, 9).
+~~~
+bool isStrictlyIncreasing(int a[], int len)
+~~~

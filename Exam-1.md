@@ -79,4 +79,8 @@ your home directory.
 
 13) Show the Unix command to list the contents of a folder in your home directory named lab1.
 
-14) 
+14) Implement a function that takes an integer value and returns true if the integer is a prime number and false otherwise. The function should have the following signature.
+~~~
+bool is_prime(int n)
+~~~
+

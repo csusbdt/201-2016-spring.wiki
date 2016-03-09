@@ -22,7 +22,11 @@ cout << ++n * 4 + k;
 
 __Figure 3:__
 ~~~
-?
+int n = 10;
+for (int i = 0; i < 40; ++i) {
+    n = n + 3;
+}
+cout << n + 2;
 ~~~
 
 3) When the code in Figure 3 runs what does it print?

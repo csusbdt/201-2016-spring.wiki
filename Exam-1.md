@@ -84,3 +84,22 @@ your home directory.
 bool is_prime(int n)
 ~~~
 
+15) Provide an implementation of the _mymaximum_ function whose declaration is shown below. The first argument of the function is an array of int and the second argument is the number of ints that are in the array. The function returns the largest int that is in the array.
+~~~
+int mymaximum(int a[], int numberOfElements)
+~~~
+
+16) Implement the function _countOccurrences_ whose declaration appears below. The first argument of the function is an array a of integers, the second argument _len_ is the number of elements in the array, and the third argument is an integer k. The function returns the number of times k occurs in a.
+~~~
+int countOccurrences(int a[], int len, int k)
+~~~
+
+17) Implement the function _isAllZeros_ that uses a loop nested inside another loop to determine whether a 2-dimensional array contains only zeros. A declaration of the function is shown above. The array passed into the function will have 50 rows and 100 columns.
+~~~
+bool isAllZeros(int a[50][100])
+~~~
+
+18) Write a predicate function that checks whether two arrays are identical (contain exactly the same elements in the same order). A declaration of the function is shown below. The function returns true if the two arrays are identical; otherwise it returns false.
+~~~
+bool areIdentical(int a[], int b[], int len)
+~~~

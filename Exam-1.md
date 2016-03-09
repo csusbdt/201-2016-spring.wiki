@@ -103,3 +103,8 @@ bool isAllZeros(int a[50][100])
 ~~~
 bool areIdentical(int a[], int b[], int len)
 ~~~
+
+19) Implement a function that determines if the unlucky number 13 appears in an array. The function returns true if 13 appears in the array at least once; otherwise it returns false. A declaration of the function is shown below.
+~~~
+bool isUnlucky(int a[], int len)
+~~~

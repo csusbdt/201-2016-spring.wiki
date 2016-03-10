@@ -12,7 +12,7 @@
 | [[Vectors]]      |  May 13  | L6         |
 | [[Sorting]]      |  May 20  | L7         |
 | [[Classes]]      |  May 27  | L8         |
-| ?                |  Jun 7   | L9         |
+| Application Development     |  Jun 14| L9  |
 | [[Application Development]] | Jun 14 | L10 |
 
 ## Lectures

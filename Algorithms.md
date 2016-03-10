@@ -20,7 +20,18 @@ Write a console program that asks the user to enter an integer greater than 1. T
 
 Develop 8 test cases and verify that your program runs correctly for them. The test cases should contain some prime numbers as well as non-prime values. Include test cases that try to break your program so that you are sure you have implemented the code correctly.
 
-Include the 8 test cases within a multi-line comment near the top of your source code file. Make sure the comment is nicely organized and easy to read and understand.
+Include the 8 test cases within a multi-line comment near the top of your source code file. Make sure the comment is nicely organized and easy to read and understand.  Here is an example:
+
+~~~
+/*
+   n       result
+  ---    ------------
+    2    prime
+    3    prime
+    4    not prime
+...
+*/
+~~~
 
 ## Exercise 2: Listing prime numbers (10 points)
 
@@ -39,7 +50,7 @@ Develop 8 test cases and verify that your program runs correctly for them. The t
 Include a description of your test cases in a multi-line comment near the top of your source code. Make sure the comment is nicely organized and easy to read and understand.
 
 
-## Exercise 1: Detecting prime numbers with functions (10 points)
+## Exercise 4: Detecting prime numbers with functions (10 points)
 
 Implement a function that takes an integer value and returns true if the integer is a prime number and false otherwise. The function should have the following signature.
 
@@ -52,7 +63,7 @@ Use an assert statement inside the function to check the precondition that n is 
 Include the function in a console program that calls the is_prime function with a range of values that test several common cases as well as the boundary cases. Use an assert statement for each test case. For example, the following tests that the function returns false for the value 100.
 
 ~~~
-assert(!is_prime(100));
+assert(is_prime(100) == false);
 ~~~
 
 You need to include the cassert header in your code in order to use the assert function.
@@ -61,13 +72,13 @@ You need to include the cassert header in your code in order to use the assert f
 #include <cassert>
 ~~~
 
-## Exercise 2: Listing prime numbers with functions (10 points)
+## Exercise 5: Listing prime numbers with functions (10 points)
 
-In the previous lab, you wrote a console application that computes and displays all the prime numbers inclusively between 2 and a number entered by the user. Write a program that has the same inputs and outputs as this previous exercise, but this time use the is_prime function you developed in the previous problem to simplify your code. Specifically, replace the inner loop by a call to is_prime so that your new program uses a single loop inside the main function rather than a loop nested within another loop.
+In Exercise 2, you wrote a console application that computes and displays all the prime numbers inclusively between 2 and a number entered by the user. Write a program that has the same inputs and outputs as this previous exercise, but this time use the is_prime function you developed in the previous problem to simplify your code. Specifically, replace the inner loop by a call to is_prime so that your new program uses a single loop inside the main function rather than a loop nested within another loop.
 
-## Exercise 3: Listing random colors with functions (10 points)
+## Exercise 6: Listing random colors with functions (10 points)
 
-Re-organize the code in your solution to Listing random colors problem of the previous lab so that generation of a random color string is performed in a function. Use functions to remove any nested loops (loops within loops) that are in your code.
+Re-organize the code in your solution to listing random colors problem of the previous lab so that generation of a random color string is performed in a function. Use functions to remove any nested loops (loops within loops) that are in your code.
 
 ## Submit Your Work
 

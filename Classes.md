@@ -1,12 +1,3 @@
-## Learning Objectives for this Assignment
-
-* Learn how to implement classes (user defined data types).
-* Understand the concept of encapsulation (hiding internal details to make usage of a class more obvious).
-* Understand how to implement and use accessor and mutator functions.
-* Understand how to implement constructors.
-* Understand how to overload member functions.
-* Learn how to break the source code for a program into separate files (compilation units).
-
 ## Assignment Folder
 
 Place source code files for this assignment in a folder named _classes_ within your Cloud9 workspace. The files should be named as _ex1.cpp_ for exercise 1 and ex2.cpp, _Number.cpp_, and _Number.h_ for exercise 2.

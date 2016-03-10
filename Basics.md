@@ -1,23 +1,3 @@
-## Learning Objectives for this Assignment
-
-* Understand the notion of a data type.
-* Distinguish between the data types int and double.
-* Understand automatic data type conversion and how to cast a double to an int and vice versa.
-* Learn the difference between floating point and integer division.
-* Learn to round floating point values to the nearest integer by adding 0.5.
-* Understand the difference between primitive and complex data types.
-* Understand how to use the string data type.
-* Understand how to change the state of a variable using the assignment operator.
-* Understand how to use mathematical operations and parentheses to form expressions.
-* C++ Operator Precedence
-* Learn how name values using the keyword const.
-* Learn how to use the complex data type called string.
-* Learn how to invoke (or call) functions.
-* Learn about the boolean data type.
-* Learn how to use conditional expressions (forms of the if statement).
-* Learn how to compare integers, floating point numbers and strings.
-* Learn how to write loops and use them to solve problems.
-
 ## Assignment Folder
 
 The source code files for this assignment should be placed in a folder named _basics_ in your Cloud9 workspace.  The files should be named as _ex1.cpp_ for exercise 1, _ex2.cpp_ for exercise 2, and so on.

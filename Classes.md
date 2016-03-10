@@ -2,7 +2,7 @@
 
 Place source code files for this assignment in a folder named _classes_ within your Cloud9 workspace. The files should be named as _ex1.cpp_ for exercise 1 and ex2.cpp, _Number.cpp_, and _Number.h_ for exercise 2.
 
-### Exercise 1: A Rectangle Class (20 points)
+## Exercise 1: A Rectangle Class (20 points)
 
 Provide an implementation of a Rectangle class.  The class should be useable in the following program.  Include this program in your submitted work.  The Rectangle class definition and main function should be in a single file named _ex1.cpp._
 
@@ -76,7 +76,7 @@ Number.cpp  contains the implementation of the constructor and isPrime
 
 Include a UML class diagram within a multi-line comment in Number.h.
 
-### <s>Exercise 2: An Egg Carton Class (20 points)</s>
+## <s>Exercise 2: An Egg Carton Class (20 points)</s>
 
 <s>Provide an implementation of the egg carton class described bellow. Develop test code that tests your implementation.</s>
 

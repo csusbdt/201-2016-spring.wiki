@@ -76,9 +76,9 @@ You need to include the cassert header in your code in order to use the assert f
 
 In Exercise 2, you wrote a console application that computes and displays all the prime numbers inclusively between 2 and a number entered by the user. Write a program that has the same inputs and outputs as this previous exercise, but this time use the is_prime function you developed in the previous problem to simplify your code. Specifically, replace the inner loop by a call to is_prime so that your new program uses a single loop inside the main function rather than a loop nested within another loop.
 
-## Exercise 6: Listing random colors with functions (10 points)
+## <s>Exercise 6: Listing random colors with functions (10 points)</s>
 
-Re-organize the code in your solution to listing random colors problem of the previous lab so that generation of a random color string is performed in a function. Use functions to remove any nested loops (loops within loops) that are in your code.
+<s>Re-organize the code in your solution to listing random colors problem of the previous lab so that generation of a random color string is performed in a function. Use functions to remove any nested loops (loops within loops) that are in your code.</s>
 
 ## Submit Your Work
 

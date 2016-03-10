@@ -82,7 +82,7 @@ then you can not run programs that create windows, because the ssh program only 
 
 Nano is easier to understand than vi, but vi is the traditional text editor that comes pre-installed on practically all UNIX-like operating systems. For this reason, vi is an important tool for system administrators.
 
-### Experience Working with C++ (20 points)
+### Experience Working with C++ (10 points)
 
 This section explains how to write, compile and run a simple C++ console program from the Linux command line. When the program runs, it prints _hello_.
 

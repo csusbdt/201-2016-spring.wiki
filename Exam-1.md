@@ -113,3 +113,5 @@ bool isUnlucky(int a[], int len)
 ~~~
 bool isStrictlyIncreasing(int a[], int len)
 ~~~
+
+21) Write a program that implements Guess-the-Number game. The program should enter a loop that starts by printing "What is the number?" After printing this, it reads the user response. (Use cin >> n to read the user response.) If the user enters a value less than 1776, the program prints "too small" and continues the loop. If the user enters a number larger than 1776, the program prints "too big" and continues the loop. If the user enters the number 1776, the program prints "you got it" and then terminates.

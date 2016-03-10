@@ -2,7 +2,7 @@
 
 Place source code files for this assignment in a folder named _arrays_ within your Cloud9 workspace. The files should be named as _ex1.cpp_ for exercise 1, _ex2.cpp_ for exercise 2, and so on.
 
-## Exercise 1: Finding the maximum value (5 points)
+## Exercise 1: Finding the maximum value (10 points)
 
 ~~~
 int mymaximum(int a[], int numberOfElements);
@@ -12,7 +12,7 @@ Provide an implementation of the mymaximum function whose declaration is shown a
 
 Write test code that thoroughly tests the function. The test code should use assertions.
 
-## Exercise 2: Counting occurrences (5 points)
+## Exercise 2: Counting occurrences (10 points)
 
 ~~~
 int countOccurrences(int a[], int len, int k);
@@ -22,7 +22,7 @@ Implement the function countOccurrences whose declaration appears above. The fir
 
 Write test code that thoroughly tests the function. The test code should use assertions.
 
-## Exercise 3: Two-dimensional arrays (5 points)
+## Exercise 3: Two-dimensional arrays (10 points)
 
 ~~~
 bool isAllZeros(int a[50][100]);
@@ -32,7 +32,7 @@ Implement the function isAllZeros that uses a loop nested inside another loop to
 
 Write test code that thoroughly tests the function. The test code should use assertions.
 
-## Exercise 4: Identical Arrays (5 points)
+## Exercise 4: Identical Arrays (10 points)
 
 ~~~
 bool areIdentical(int a[], int b[], int len);
@@ -42,7 +42,7 @@ Write a predicate function that checks whether two arrays are identical (contain
 
 Write test code that tests every statement in the function. Use assertions in your test code.
 
-## Exercise 5: Unlucky Arrays (5 points)
+## Exercise 5: Unlucky Arrays (10 points)
 
 ~~~
 bool isUnlucky(int a[], int len);
@@ -50,7 +50,7 @@ bool isUnlucky(int a[], int len);
 
 Implement a function that determines if the unlucky number 13 appears in an array. The function returns true if 13 appears in the array at least once; otherwise it returns false. Write test code that tests every statement in the function. Use assertions in your test code.
 
-## Exercise 6: Ordered Arrays (5 points)
+## Exercise 6: Ordered Arrays (10 points)
 
 ~~~
 bool isStrictlyIncreasing(int a[], int len);

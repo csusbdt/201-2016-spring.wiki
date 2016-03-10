@@ -10,6 +10,10 @@ The program displays a 3 by 3 grid, which is initially blank. When the player ta
 
 After each turn, your code needs to check for a win or a tie. If either of these conditions are met, then the program displays the result and terminates.
 
+## EXTRA CREDIT: Graphics Programming (20 points)
+
+Implement your tic tac toe program using the SDL2 library.  Your program should not be a console program; rather, it should run inside a graphics window.
+
 ## Submit Your Work
 
 Submit your work by sending the url of your Cloud9 workspace to the teaching assistant and CC me.  The subject line of your email should be _201 Assignment: Application_.

@@ -2,7 +2,7 @@
 
 Place source code files for this assignment in a folder named _vectors_ within your Cloud9 workspace. The files should be named as _ex1.cpp_ for exercise 1, _ex2.cpp_ for exercise 2, and so on.
 
-## Exercise 1: Finding the maximum value (5 points)
+## Exercise 1: Finding the maximum value (10 points)
 
 ~~~
 int mymaximum(const vector<int> & v);
@@ -12,7 +12,7 @@ Provide an implementation of the mymaximum function whose declaration is shown a
 
 Write test code that thoroughly tests the function. The test code should use assertions.
 
-## Exercise 2: Appending integers (5 points)
+## Exercise 2: Appending integers (10 points)
 
 ~~~
 void append(vector<int> & v, int n);
@@ -22,7 +22,7 @@ Provide an implementation of the function whose declaration is shown above. The 
 
 Write test code that thoroughly tests the function. The test code should use assertions.
 
-## Exercise 3: Appending vectors (5 points)
+## Exercise 3: Appending vectors (10 points)
 
 ~~~
 void appendVector(vector<int> & v, const vector<int> & w);
@@ -32,13 +32,13 @@ Provide an implementation of the appendVector function whose declaration is show
 
 Write test code that thoroughly tests the function. The test code should use assertions.
 
-## Exercise 4: Vector insertion (5 points)
+## Exercise 4: Vector insertion (10 points)
 
 Suppose a vector v contains a sequence of integers ordered from lowest to highest. For example, v might contain the values 3, 6, 7, 12. Write a function called insert that takes this vector v as a first argument and an integer k as the second argument. The function inserts k into the vector so that it preserves the order of elements. For example, if v were (3, 6, 7, 12) and k were 5, then after calling the function, v would be (3, 5, 6, 7, 12). In your implementation of insert, do not use the insert function of the vector class (v.insert).
 
 Write test code that thoroughly tests the function. The test code should use assertions.
 
-## Exercise 5: Counting occurrences (5 points)
+## Exercise 5: Counting occurrences (10 points)
 
 ~~~
 int countOccurrences(const vector<int> & v, int k);
@@ -48,7 +48,7 @@ Implement the function countOccurrences whose declaration appears above. The fir
 
 Write test code that thoroughly tests the function. The test code should use assertions.
 
-## Exercise 6: Identical Vectors (5 points)
+## Exercise 6: Identical Vectors (10 points)
 
 ~~~
 bool areIdentical(const vector<int> & a, const vector<int> & b);
@@ -58,7 +58,7 @@ Write a predicate function that checks whether two vectors are identical (contai
 
 Write test code that tests every statement in the function. Use assertions in your test code.
 
-## Exercise 7: Unlucky Vectors (5 points)
+## Exercise 7: Unlucky Vectors (10 points)
 
 ~~~
 bool isUnlucky(vector<int> & v);
@@ -66,7 +66,7 @@ bool isUnlucky(vector<int> & v);
 
 Implement a function that determines if the unlucky number 13 appears in a vector. The function returns true if 13 appears in the vector at least once; otherwise it returns false. Write test code that tests every statement in the function. Use assertions in your test code.
 
-## Exercise 8: Ordered Vectors (5 points)
+## Exercise 8: Ordered Vectors (10 points)
 
 ~~~
 bool isStrictlyIncreasing(const vector<int> & v);
@@ -76,7 +76,7 @@ Write a predicate function called isStrictlyIncreasing that checks whether a vec
 
 Write test code that tests every statement in the function. Use assertions in your test code.
 
-## Exercise 9: Flatten (5 points)
+## Exercise 9: Flatten (10 points)
 
 ~~~
 vector<int> flatten(int a[100][200]);

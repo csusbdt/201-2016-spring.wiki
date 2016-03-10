@@ -1,7 +1,3 @@
-## Learning Objectives for this Assignment
-
-* Develop creative problem solving skills.
-
 ## Assignment Folder
 
 Place source code files for this assignment in a folder named _application_ within your Cloud9 workspace.

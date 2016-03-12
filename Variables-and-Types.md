@@ -7,3 +7,27 @@
 * Reserved words that can not be used for identifiers.
 * Case sensitivity
 * Fundamental types (See table in [Variables and Types](http://www.cplusplus.com/doc/tutorial/variables/).)
+* See [numeric_limits](http://www.cplusplus.com/reference/limits/numeric_limits/).
+
+The following code take from [Variables and Types](http://www.cplusplus.com/doc/tutorial/variables/).
+
+~~~
+// initialization of variables
+
+#include <iostream>
+
+using namespace std;
+
+int main () {
+  int a=5;               // initial value: 5
+  int b(3);              // initial value: 3
+  int c{2};              // initial value: 2
+  int result;            // initial value undetermined
+
+  a = a + b;
+  result = a - c;
+  cout << result;
+
+  return 0;
+}
+~~~

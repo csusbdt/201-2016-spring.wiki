@@ -30,5 +30,19 @@
 * C++ is evolving; we will use a version referred to as _C++11_.
 * The number _11_ in _C++11_ means the version was released in 2011.
 
+To compile our programs from the command line in Linux and OS X, use the following, where the xourse code is stored in a file named _main.cpp_.
 
+~~~
+c++ -std=c++11 main.cpp
+~~~
 
+Under windows, you can use Visual Studio, CodeBlocks or other development tool to compile source code.  In these tools, you can select C++11 as the language version to use in a project settings window.
+
+Most likely, you can ignore the C++ version when compiling source code in this course.
+
+## Console programs
+
+* Programs that run inside terminal windows are called console programs.
+* Programs that manipulate a window are window-based applications.
+* In this course, we will focus on console-based programs.
+* I might demonstrate window-based programs at the end of the course.

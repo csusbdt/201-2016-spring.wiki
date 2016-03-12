@@ -1,3 +1,7 @@
+## Reading
+
+* [Compilers](http://www.cplusplus.com/doc/tutorial/introduction/)
+
 ## Computers
 
 * Computers are comprised of three main components:

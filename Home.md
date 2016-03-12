@@ -19,8 +19,8 @@
 
 |  Date  |   Notes   |
 |--------|-----------|
-| Apr 4  | [[Compilers]]<br> [[Structure of a Program]]<br> [[Variables and Types]]<br> [Constants](http://www.cplusplus.com/doc/tutorial/constants/)<br> [Operators](http://www.cplusplus.com/doc/tutorial/operators/) |
-| Apr 6  | [Basic Input/Output](http://www.cplusplus.com/doc/tutorial/basic_io/)<br> [Statements and Flow Control](http://www.cplusplus.com/doc/tutorial/control/) |
+| Apr 4  | [[Compilers]]<br> [[Structure of a Program]]<br> [[Variables and Types]]<br> |
+| Apr 6  | [Constants](http://www.cplusplus.com/doc/tutorial/constants/)<br> [Operators](http://www.cplusplus.com/doc/tutorial/operators/)<br> [Basic Input/Output](http://www.cplusplus.com/doc/tutorial/basic_io/)<br> [Statements and Flow Control](http://www.cplusplus.com/doc/tutorial/control/) |
 | Apr 11 | [Functions](http://www.cplusplus.com/doc/tutorial/functions/) |
 | Apr 13 | [Overloads and Templates](http://www.cplusplus.com/doc/tutorial/functions2/) |
 | Apr 18 | [Name Visibility](http://www.cplusplus.com/doc/tutorial/namespaces/) |

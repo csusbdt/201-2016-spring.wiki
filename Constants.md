@@ -29,3 +29,22 @@ cout << sizeof(k) << endl; // should print 4
 auto n = 2L;  // A suffix of L on an integer literal specifies long int.
 cout << sizeof(n) << endl; // should print 8
 ~~~
+
+## Character and string literals
+
+~~~
+char c = 'x';  // character literal
+
+const char * s = "xyz";  // character string literal 
+
+const char * t = "Dear John,\nHow are you?\n" // In a string literal, \n is a newline character.
+
+cout << "\\"; // prints a single backslash
+
+cout << "\""; // prints a single quote character
+
+cout << "This is "  "a single "
+        "line of characters\n";
+
+~~~
+

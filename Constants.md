@@ -48,18 +48,33 @@ cout << "This is "  "a single "
 
 ~~~
 
+## Multi-byte characters
+
 ~~~
 #include <iostream>
 
 using namespace std;
 
 int main() {
-        cout << sizeof("hi") << endl;    //  3 bytes; ascii characters
-        cout << sizeof(u8"hi") << endl;  //  3 bytes; utf8 characters
-        cout << sizeof(u8"\xcb\xb5") << endl;  //  3 bytes; utf8 characters
-        cout << u8"\xce\xa3" << endl;    //  prints greek letter sigma
-        cout << sizeof(u"hi") << endl;   //  6 bytes; char16_t characters
-        cout << sizeof(U"hi") << endl;   // 12 bytes; char32_t characters
-        cout << sizeof(L"hi") << endl;   // 12 bytes; wchar_t characters
+        cout << sizeof("hi")         << endl;  //  3 bytes; ascii characters
+        cout << sizeof(u8"hi")       << endl;  //  3 bytes; utf8 characters
+        cout << sizeof(u8"\xce\xa3") << endl;  //  3 bytes; utf8 characters
+        cout << u8"\xce\xa3"         << endl;  //  prints greek letter sigma
+        cout << sizeof(u"hi")        << endl;  //  6 bytes; char16_t characters
+        cout << sizeof(U"hi")        << endl;  // 12 bytes; char32_t characters
+        cout << sizeof(L"hi")        << endl;  // 12 bytes; wchar_t characters
 }
 ~~~
+
+## Constants
+
+~~~
+cout << 2 * 3.1415926 * r << endl;
+
+const double pi = 3.1415926;
+cout << 2 * pi * r << endl;
+
+#define PI 3.1415926
+cout << 2 * PI * r << endl;
+~~~
+

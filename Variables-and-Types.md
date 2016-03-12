@@ -31,3 +31,10 @@ int main () {
   return 0;
 }
 ~~~
+
+## auto and decltype
+
+~~~
+auto k = 3;     // k is of type int.
+decltype(k) p;  // p has the same type as k.
+~~~

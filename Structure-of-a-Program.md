@@ -1,6 +1,6 @@
 ## Reading
 
-[Structure f a Program](http://www.cplusplus.com/doc/tutorial/program_structure/)
+[Structure of a Program](http://www.cplusplus.com/doc/tutorial/program_structure/)
 
 ~~~
 /*
@@ -18,6 +18,8 @@ int main() {
 }
 ~~~
 
+Spaces and line breaks increase readability.
+
 ~~~
 // This is a valid program, equivalent to the one above.
 // Line breaks and spaces are for improving readability;
@@ -27,3 +29,16 @@ int main() {
 #include <iostream>
 using namespace std;int main(){cout<<"Hello.\n";}
 ~~~
+
+If you don't _use_ the std namespace, then you need to prefix
+identifiers from that namespace with _std::_  See the following.
+
+~~~
+#include <iostream>
+
+int main() {
+    std::cout << "Hello.\n";
+}
+~~~
+
+

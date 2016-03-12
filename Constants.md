@@ -1,0 +1,31 @@
+## Reading
+
+* [Constants](http://www.cplusplus.com/doc/tutorial/constants/)
+
+## Literal Constants
+
+The number 5 in the following code is called a literal constant.
+
+~~~
+k = 5;
+~~~
+
+The following illustrates how to represent the number 75 using three different bases.
+
+~~~
+75         // decimal
+0113       // octal
+0x4b       // hexadecimal 
+~~~
+
+Use __sizeof()__ to determine the size of a variable.
+
+~~~
+cout << sizeof(int) << endl; // should print 4
+
+int k;
+cout << sizeof(k) << endl; // should print 4
+
+auto n = 2L;  // A suffix of L on an integer literal specifies long int.
+cout << sizeof(n) << endl; // should print 8
+~~~

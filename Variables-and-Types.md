@@ -38,3 +38,8 @@ int main () {
 auto k = 3;     // k is of type int.
 decltype(k) p;  // p has the same type as k.
 ~~~
+
+## Strings
+
+* Different ways to declare and initialize strings.
+* Difference between endl and \n.

@@ -1,6 +1,6 @@
 ## Reading
 
-* [Statements and Flow Control](http://www.cplusplus.com/doc/tutorial/control/)
+[Statements and Flow Control](http://www.cplusplus.com/doc/tutorial/control/)
 
 * if-else statements
 * Braces can be used to define sub-statements.
@@ -22,3 +22,6 @@ int main() {
 }
 ~~~
 
+* continue statements
+* break statements
+* switch statements

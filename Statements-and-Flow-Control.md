@@ -4,6 +4,7 @@
 
 * if-else statements
 * Braces can be used to define sub-statements.
+* switch statements
 * while loop
 * do while loop
 * for loop
@@ -23,5 +24,4 @@ int main() {
 ~~~
 
 * continue statements
-* break statements
-* switch statements
+* break statements inside loops

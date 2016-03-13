@@ -21,8 +21,8 @@
 |--------|-----------|
 | Apr 4  | [[Compilers]]<br> [[Structure of a Program]]<br> [[Variables and Types]]<br> |
 | Apr 6  | [[Constants]]<br> [[Operators]]<br> [[Basic Input Output]]<br> [[Statements and Flow Control]] |
-| Apr 11 | [[Functions]] |
-| Apr 13 | [[Overloads and Templates]] |
+| Apr 11 | [[Functions]]<br> [[Overloads and Templates]] |
+| Apr 13 |  |
 | Apr 18 | [Name Visibility](http://www.cplusplus.com/doc/tutorial/namespaces/) |
 | Apr 20 | [Arrays](http://www.cplusplus.com/doc/tutorial/arrays/) |
 | Apr 25 | [Character Sequences](http://www.cplusplus.com/doc/tutorial/ntcs/) |

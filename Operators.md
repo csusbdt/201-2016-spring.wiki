@@ -30,7 +30,7 @@ m = n = k = 13;  // They're all set to 13.
 * logical operators &&, ||, !
 
  a | b | a &amp;&amp; b
----|---|---------------
+---|---|:-------------:
  T | T | T
  T | F | F
  F | T | F

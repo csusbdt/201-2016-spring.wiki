@@ -19,3 +19,20 @@ m = n = k = 13;  // They're all set to 13.
 
 ## Arithmetic operators
 
+* basic arithmetic operators
+* compound assignment operators
+* increment operators
+
+## Boolean operators
+
+* relational and comparison <, >, ==, !=, <=, => 
+* common bug is to confuse assignment with equality
+* logical operators &&, ||, !
+
+ a | b | a &amp;&amp; b
+---|---|---------------
+ T | T | T
+ T | F | F
+ F | T | F
+ F | F | F
+

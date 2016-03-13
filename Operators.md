@@ -36,7 +36,7 @@ m = n = k = 13;  // They're all set to 13.
  F | T | F
  F | F | F
 
- a | b | a &x124;&x124; b
+ a | b | a &#124;&#124; b
 :-:|:-:|:---------------:
  T | T | T
  T | F | T

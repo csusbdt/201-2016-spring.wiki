@@ -28,6 +28,7 @@ m = n = k = 13;  // They're all set to 13.
 * relational and comparison <, >, ==, !=, <=, => 
 * common bug is to confuse assignment with equality
 * logical operators &&, ||, !
+* conditional ternary operator
 
  a | b | a &amp;&amp; b
 :-:|:-:|:-------------:
@@ -47,3 +48,15 @@ m = n = k = 13;  // They're all set to 13.
 :-:|:--:
  T | F
  F | T
+
+## Other operators
+
+* comma operator
+* bitwise operators &amp;, |, ~, ^, <<, >>
+* type cast
+* sizeof
+
+## Operator precedence
+
+* See table in [[Operators]](http://www.cplusplus.com/doc/tutorial/operators/)
+* left-to-right and right-to-left

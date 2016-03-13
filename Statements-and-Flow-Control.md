@@ -1,0 +1,24 @@
+## Reading
+
+* [Statements and Flow Control](http://www.cplusplus.com/doc/tutorial/control/)
+
+* if-else statements
+* Braces can be used to define sub-statements.
+* while loop
+* do while loop
+* for loop
+
+Example of a range-based for loop:
+~~~
+#include <iostream>
+
+using namespace std;
+
+int main() {
+    string s = "This is it.";
+    for (char c : s) {
+        cout << c << endl;
+    }
+}
+~~~
+

@@ -30,17 +30,18 @@ Use __stringstream__ to convert a string into a stream.
 ~~~
 #include <iostream>
 #include <sstream>
+#include <cassert>
 
 using namespace std;
 
 int main() {
-    stringstream ss("here we are");
+    stringstream ss("Amount: 4");
     string s;
+    int i;
     ss >> s;
-    assert(s == "here");
-    ss >> s;
-    assert(s == "we");
-    ss >> s;
-    assert(s == "are");
+    assert(s == "Amount:");
+    ss >> i;
+    assert(i == 4);
+    cout << "All tests passed." << endl;
 }
 ~~~

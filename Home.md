@@ -24,9 +24,9 @@
 | Apr 11 | [[Functions]]<br> [[Overloads and Templates]]<br> [[Name Visibility]] |
 | Apr 13 | [[Arrays Lecture]]<br> [[Character Sequences]] |
 | Apr 18 |  |
-| Apr 20 |  |
+| Apr 20 | [[Pointers]] |
 | Apr 25 |  |
-| Apr 27 | [Pointers](http://www.cplusplus.com/doc/tutorial/pointers/)         |
+| Apr 27 |  |
 | May 2  | [[Exam 1]]: covers up to and including arrays   |
 | May 4  | [Dynamic Memory](http://www.cplusplus.com/doc/tutorial/dynamic/) |
 | May 9  | [Data Structures](http://www.cplusplus.com/doc/tutorial/structures/)<br> [Other data types](http://www.cplusplus.com/doc/tutorial/other_data_types/) (omit unions) |

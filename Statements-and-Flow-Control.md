@@ -2,9 +2,14 @@
 
 [Statements and Flow Control](http://www.cplusplus.com/doc/tutorial/control/)
 
+## Branches
+
 * if-else statements
 * Braces can be used to define sub-statements.
 * switch statements
+
+## Loops
+
 * while loop
 * do while loop
 * for loop

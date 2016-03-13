@@ -58,5 +58,5 @@ m = n = k = 13;  // They're all set to 13.
 
 ## Operator precedence
 
-* See table in [[Operators]](http://www.cplusplus.com/doc/tutorial/operators/)
+* See table in [Operators](http://www.cplusplus.com/doc/tutorial/operators/)
 * left-to-right and right-to-left

@@ -57,3 +57,4 @@ int * q = 0;  // same as nullptr
 
 ## Pointers to functions
 
+Demonstrate: declare a function called _round_ that takes a double and returns an int.  Pass this to a function that calls it.

@@ -17,7 +17,7 @@
 * [Data Structures](http://www.cplusplus.com/doc/tutorial/structures/)
 * [Other data types](http://www.cplusplus.com/doc/tutorial/other_data_types/) Omit unions
 * [Classes I](http://www.cplusplus.com/doc/tutorial/classes/)
-* [Special Members](http://www.cplusplus.com/doc/tutorial/classes2/)
+* [Special Members](http://www.cplusplus.com/doc/tutorial/classes2/) Constructors, destructors, copy constructors
 * [Preprocessor Directives](http://www.cplusplus.com/doc/tutorial/preprocessor/)
 
 ## References

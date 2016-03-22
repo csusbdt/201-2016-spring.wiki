@@ -28,11 +28,17 @@ int main() {
         assert(t2 == 1);
         assert(t3 == 2);
 
-        enum Day { Sunday = 1, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday };
-        Day d1 = Sunday;
-        Day d2 = Wednesday;
+        enum Day { sunday = 1, monday, tuesday, wednesday, thursday, friday, saturday };
+        Day d1 = sunday;
+        Day d2 = wednesday;
 
         assert(d1 == 1);
         assert(d2 == 4);
 }
+~~~
+
+## Enum class
+
+~~~
+
 ~~~

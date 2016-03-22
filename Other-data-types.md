@@ -40,5 +40,18 @@ int main() {
 ## Enum class
 
 ~~~
+// Compile with -std=c++11
+#include <iostream>
+#include <cassert>
 
+using namespace std;
+
+int main() {
+        enum class Day { sunday = 1, monday, tuesday, wednesday, thursday, friday, saturday };
+        Day d1 = Day::sunday;
+        Day d2 = Day::wednesday;
+
+        assert(d1 == Day::sunday);
+        assert(d2 == Day::wednesday);
+}
 ~~~

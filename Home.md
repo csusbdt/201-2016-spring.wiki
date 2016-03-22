@@ -31,7 +31,7 @@
 | May 4  | [[Dynamic Memory]] |
 | May 9  | [[Structs]]<br> [[Other data types]] |
 | May 11 | [[Classes I]] |
-| May 16 | [Special Members](http://www.cplusplus.com/doc/tutorial/classes2/) |
+| May 16 | [[Special Members]] |
 | May 18 | [Type Conversions](http://www.cplusplus.com/doc/tutorial/typecasting/) |
 | May 23 | [[Exam 2]]    |
 | May 25 | [Preprocessor Directives](http://www.cplusplus.com/doc/tutorial/preprocessor/) |

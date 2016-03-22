@@ -112,6 +112,12 @@ The above command generates an executable file named _a.out_. To run this file, 
 
 Modify the source code in _hello.cpp_ so that it displays _Hello, Alice._ Test that your changes produce an executable file that runs as expected.
 
+To use features that are part of the C++11 standard, use the following.
+
+~~~
+c++ hello.cpp -std=c++11
+~~~
+
 ## Submit Your Work
 
 To complete this lab, send an email to the teaching assistant that includes a link to your Codecademy profile and the URL of your Cloud9 cse201 workspace.

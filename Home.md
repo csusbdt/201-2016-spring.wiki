@@ -34,7 +34,7 @@
 | May 16 | [[Special Members]] |
 | May 18 | |
 | May 23 | [[Exam 2]]    |
-| May 25 | [Preprocessor Directives](http://www.cplusplus.com/doc/tutorial/preprocessor/) |
+| May 25 | [[Preprocessor Directives]] |
 | May 30 | Holiday   |
 | Jun 1  | Application development; see [experiments](https://github.com/csusbdt/201-2016-spring/tree/master/experiments)      |
 | Jun 6  | Application development       |

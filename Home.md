@@ -33,7 +33,7 @@
 | May 11 | [[Structs]]<br> [[Other data types]] |
 | May 16 | [[Classes I]] |
 | May 18 | [[Special Members]]<br> [[Preprocessor Directives]] |
-| May 23 | [[Exam 2]]    |
+| May 23 | [[Exam 2]]: covers up to and including sorting |
 | May 25 | |
 | May 30 | Holiday   |
 | Jun 1  | Application development; see [experiments](https://github.com/csusbdt/201-2016-spring/tree/master/experiments)      |

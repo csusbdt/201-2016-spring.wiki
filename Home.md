@@ -25,19 +25,19 @@
 | Apr 13 | [[Arrays Lecture]] |
 | Apr 18 | [[Character Sequences]] |
 | Apr 20 | [[Pointers]] |
-| Apr 25 |  |
-| Apr 27 |  |
+| Apr 25 | Application development; see [experiments](https://github.com/csusbdt/201-2016-spring/tree/master/experiments) |
+| Apr 27 | Application development |
 | May 2  | [[Exam 1]]: covers up to and including arrays   |
-| May 4  | |
+| May 4  | Exam 1 results |
 | May 9  | [[Dynamic Memory]] |
 | May 11 | [[Structs]]<br> [[Other data types]] |
 | May 16 | [[Classes I]] |
 | May 18 | [[Special Members]]<br> [[Preprocessor Directives]] |
 | May 23 | [[Exam 2]]: covers up to and including sorting |
-| May 25 | |
+| May 25 | Exam 2 results |
 | May 30 | Holiday   |
-| Jun 1  | Application development; see [experiments](https://github.com/csusbdt/201-2016-spring/tree/master/experiments)      |
-| Jun 6  | Application development       |
-| Jun 8  | Application development       |
-| Jun 13 | Application development       |
+| Jun 1  | Application development |
+| Jun 6  | Application development |
+| Jun 8  | Application development |
+| Jun 13 | Application development |
 | Jun 15 | [[Final Exam]] |

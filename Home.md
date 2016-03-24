@@ -40,4 +40,4 @@
 | Jun 6  | Application development       |
 | Jun 8  | Application development       |
 | Jun 13 | Application development       |
-| Jun 15 | Final Exam |
+| Jun 15 | [[Final Exam]] |

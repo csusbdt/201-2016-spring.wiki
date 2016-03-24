@@ -22,8 +22,8 @@
 | Apr 4  | [[Compilers]]<br> [[Structure of a Program]]<br> [[Variables and Types]]<br> |
 | Apr 6  | [[Constants]]<br> [[Operators]]<br> [[Basic Input Output]]<br> [[Statements and Flow Control]] |
 | Apr 11 | [[Functions]]<br> [[Overloads and Templates]]<br> [[Name Visibility]] |
-| Apr 13 | [[Arrays Lecture]]<br> [[Character Sequences]] |
-| Apr 18 |  |
+| Apr 13 | [[Arrays Lecture]] |
+| Apr 18 | [[Character Sequences]] |
 | Apr 20 | [[Pointers]] |
 | Apr 25 |  |
 | Apr 27 |  |

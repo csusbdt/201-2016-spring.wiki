@@ -28,11 +28,11 @@
 | Apr 25 |  |
 | Apr 27 |  |
 | May 2  | [[Exam 1]]: covers up to and including arrays   |
-| May 4  | [[Dynamic Memory]] |
-| May 9  | [[Structs]]<br> [[Other data types]] |
-| May 11 | [[Classes I]] |
-| May 16 | [[Special Members]] |
-| May 18 | [[Preprocessor Directives]] |
+| May 4  | |
+| May 9  | [[Dynamic Memory]] |
+| May 11 | [[Structs]]<br> [[Other data types]] |
+| May 16 | [[Classes I]] |
+| May 18 | [[Special Members]]<br> [[Preprocessor Directives]] |
 | May 23 | [[Exam 2]]    |
 | May 25 | |
 | May 30 | Holiday   |

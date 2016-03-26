@@ -2,18 +2,21 @@
 
 ## Assignments
 
-|    Assignment    | Deadline | Gradesheet |
-|------------------|----------|------------|
-| [[Command Line]] |  Apr 8   | L1         |
-| [[Basics]]       |  Apr 15  | L2         |
-| [[Algorithms]]   |  Apr 22  | L3         |
-| [[Arrays]]       |  Apr 29  | L4         |
-| [[Searching]]    |  May 6   | L5         |
-| [[Vectors]]      |  May 13  | L6         |
-| [[Sorting]]      |  May 20  | L7         |
-| [[Classes]]      |  May 27  | L8         |
-| Application Development     |  Jun 14| L9  |
-| [[Application Development]] | Jun 14 | L10 |
+|          Assignment         | Deadline | Gradesheet |
+|-----------------------------|----------|------------|
+| [[Command Line]]            |  Apr 8   | L1         |
+| [[Basics]]                  |  Apr 15  | L2         |
+| [[Algorithms]]              |  Apr 22  | L3         |
+| [[Arrays]]                  |  Apr 29  | L4         |
+| [[Exam 1]]                  |  May 2   | E1         |
+| [[Searching]]               |  May 6   | L5         |
+| [[Vectors]]                 |  May 13  | L6         |
+| [[Sorting]]                 |  May 20  | L7         |
+| [[Exam 2]]                  |  May 23  | E2         |
+| [[Classes]]                 |  May 27  | L8         |
+| Application Development     |  Jun 14  | L9         |
+| [[Application Development]] | Jun 14   | L10        |
+| [[Final Exam]]              |  Jun 15  | Final      |
 
 ## Lectures
 

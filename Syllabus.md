@@ -11,7 +11,7 @@ Textbook:           Online, see [[Reading]]
 Instructor:         Dr. David Turner
 Email:              dturner@csusb.edu
 Office hours:       JB 340, Mon. 3:30 - 5:30, Wed 3:30 - 5:30
-Teaching Assistant: Juan Navares nevaresj@coyote.csusb.edu
+Teaching Assistant: Juan Nevares nevaresj@coyote.csusb.edu
 Website:            https://github.com/csusbdt/201-2016-spring/wiki/
 ~~~
 

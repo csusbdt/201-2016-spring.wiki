@@ -28,7 +28,7 @@
 | Apr 13 | [[Arrays Lecture]] |
 | Apr 18 | [[Character Sequences]] |
 | Apr 20 | [[Pointers]] |
-| Apr 25 | Application development; see [experiments](https://github.com/csusbdt/201-2016-spring/tree/master/experiments) |
+| Apr 25 | Application development; see [source code on GitHub](https://github.com/csusbdt/201-2016-spring/tree/master/) |
 | Apr 27 | Application development |
 | May 2  | [[Exam 1]]: covers up to and including arrays   |
 | May 4  | Exam 1 results |

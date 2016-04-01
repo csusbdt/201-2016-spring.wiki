@@ -9,7 +9,7 @@ You will submit your assignments using a [Cloud9](https://c9.io/) workspace.  To
 
 * Create a free Cloud9 account.
 * Create a Cloud9 workspace named cse201 using the C/C++ project type.
-* Share your cse201 workspace with the teaching assistant Juan Nevares and me. My Cloud9 id is _csusbdt_ and Juan's id is _????_.
+* Share your cse201 workspace with the teaching assistant Juan Nevares and me. My Cloud9 id is _csusbdt_ and Juan's id is _jnevares_.
 
 Although you will submit your work using Cloud9, there are several other environments that you can work in, which are described as follows.
 
@@ -120,6 +120,6 @@ c++ hello.cpp -std=c++11
 
 ## Submit Your Work
 
-To complete this lab, send an email to the teaching assistant that includes a link to your Codecademy profile and the URL of your Cloud9 cse201 workspace.
+To complete this lab, send an email to the teaching assistant that includes a link to your Codecademy profile and the URL of your Cloud9 cse201 workspace.  Put the phrase _Command Line Assignment_ in the subject line of your email.
 
 For full credit on this assignment, your Codecademy profile should list _Learn the Command Line_ as a completed skill and the hello program in your Cloud9 workspace should compile and run.

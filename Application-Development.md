@@ -10,9 +10,13 @@ The program displays a 3 by 3 grid, which is initially blank. When the player ta
 
 After each turn, your code needs to check for a win or a tie. If either of these conditions are met, then the program displays the result and terminates.
 
+There are plenty of tic tac toe programs on the Internet that you can look up.  However, copying someone else's code to solve this problem will not help you develop the software development skills needed to write original code.  For this reason, I will not accept work that was copied from the Internet.
+
 ## EXTRA CREDIT: Graphics Programming (20 points)
 
 Implement your tic tac toe program using the SDL2 library.  Your program should not be a console program; rather, it should run inside a graphics window.
+
+You will not be able to do this problem using the Cloud9 workspace because the workspace only supports console-based programs and not programs that run in operating system windows.  Therefore, if you work on this problem, you will need to work on a local computer with a C++ compiler.
 
 ## Submit Your Work
 

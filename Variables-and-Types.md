@@ -14,7 +14,7 @@
 * Fundamental types (See table in [Variables and Types](http://www.cplusplus.com/doc/tutorial/variables/).)
 * See [numeric_limits](http://www.cplusplus.com/reference/limits/numeric_limits/).
 
-The following code take from [Variables and Types](http://www.cplusplus.com/doc/tutorial/variables/).
+The following code taken from [Variables and Types](http://www.cplusplus.com/doc/tutorial/variables/).
 
 ~~~
 // initialization of variables

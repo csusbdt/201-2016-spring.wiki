@@ -15,7 +15,7 @@
 | [[Exam 2]]                  |  May 23  | E2         |
 | [[Classes]]                 |  May 27  | L8         |
 | Application Development     |  Jun 14  | L9         |
-| [[Application Development]] | Jun 14   | L10        |
+| [[Application Development]] | Jun 14   | L9         |
 | [[Final Exam]]              |  Jun 15  | Final      |
 
 ## Lectures

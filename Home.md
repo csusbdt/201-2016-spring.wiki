@@ -22,9 +22,9 @@
 
 |  Date  |   Notes   | Video |
 |--------|-----------|-------|
-| Apr 4  | [[Compilers]]<br> [[Structure of a Program]]<br> [[Variables and Types]]<br>[How to Hack an Election](http://www.bloomberg.com/features/2016-how-to-hack-an-election/) | [video](https://youtu.be/GRv5JZ-Luno) |
-| Apr 6  | [[Constants]]<br> [[Operators]]<br> [[Basic Input Output]]<br> [[Statements and Flow Control]] |
-| Apr 11 | [[Functions]]<br> [[Overloads and Templates]]<br> [[Name Visibility]] |
+| Apr 4  | [[Compilers]]<br> [[Structure of a Program]] | [video](https://youtu.be/GRv5JZ-Luno) |
+| Apr 6  | [[Variables and Types]]<br>[How to Hack an Election](http://www.bloomberg.com/features/2016-how-to-hack-an-election/) | [video](https://youtu.be/jl4gZn7QC20) |
+| Apr 11 | [[Constants]]<br> [[Operators]]<br> [[Basic Input Output]]<br> [[Statements and Flow Control]]<br> [[Functions]]<br> [[Overloads and Templates]]<br> [[Name Visibility]] |
 | Apr 13 | [[Arrays Lecture]] |
 | Apr 18 | [[Character Sequences]] |
 | Apr 20 | [[Pointers]] |

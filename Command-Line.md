@@ -130,3 +130,7 @@ To get the Codecademy profile link, after completing all the exercises, you must
 2. Move the mouse towards the upper-right hand corner of the screen. You should see a colorful, pixel icon that you can click on.
 3. It should contain options to "View Profile" or Logout. Click on "View Profile".
 4. After you are on your profile, copy the URL on top of the browser screen.
+
+To get your Cloud9 cse201 Environment link:
+
+After logging into Cloud9, open your cse201 workspace by clicking the Green _Open_ button.  Then copy the URL on top of the browser screen. It should look like the following: https://ide.c9.io/<cloud9_id>/cse201, where <cloud9_id> is represented as the username you made when you made the account.

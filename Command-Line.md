@@ -123,3 +123,9 @@ c++ hello.cpp -std=c++11
 To complete this lab, send an email to the teaching assistant that includes a link to your Codecademy profile and the URL of your Cloud9 cse201 workspace.  The subject line of your email should be __201 Assignment: Command Line__.
 
 For full credit on this assignment, your Codecademy profile should list _Learn the Command Line_ as a completed skill and the hello program in your Cloud9 workspace should compile and run.
+
+To get the Codecademy profile link, after completing all the exercises, you must:
+1. Log in to Codecademy.
+2. Move the mouse towards the upper-right hand corner of the screen. You should see a colorful, pixel icon that you can click on.
+3. It should contain options to "View Profile" or Logout. Click on "View Profile".
+4. After you are on your profile, copy the URL on top of the browser screen.

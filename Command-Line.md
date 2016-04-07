@@ -125,6 +125,7 @@ To complete this lab, send an email to the teaching assistant that includes a li
 For full credit on this assignment, your Codecademy profile should list _Learn the Command Line_ as a completed skill and the hello program in your Cloud9 workspace should compile and run.
 
 To get the Codecademy profile link, after completing all the exercises, you must:
+
 1. Log in to Codecademy.
 2. Move the mouse towards the upper-right hand corner of the screen. You should see a colorful, pixel icon that you can click on.
 3. It should contain options to "View Profile" or Logout. Click on "View Profile".

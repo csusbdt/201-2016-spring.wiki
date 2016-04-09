@@ -19,7 +19,9 @@ Website:            https://github.com/csusbdt/201-2016-spring/wiki/
 
 In lecture, I will cover the material in the course [[Reading]]. During our weekly lab sessions, you will perform activities to improve your understanding of some of the material presented in lecture. I will assign programming problems that you will complete inside and outside of lab. There will be 2 exams and a final exam.
 
-All required work is detailed in the course website. I will announced in class or by email changes to required work, points, deadlines and exam dates.
+All required work is detailed in the course website. I will announced in class or by email changes to required work, points, deadlines and exam dates.  
+
+You can keep track of your progress in the course by checking the [Grade Sheet](https://docs.google.com/spreadsheets/d/1Xf6ujJCDmrVAiWVpSIfR4jhOW2N76i1KuyZiYtv-FMQ/pubhtml?gid=1&single=true).  The course TA will send you your grade sheet code when you submit your first assignment.
 
 I encourage you to collaborate with other students to complete the labs and assignments. However, you must submit assigned work individually and you are required to understand what you submit. I will use exams and a final exam to assess your understanding of submitted work for labs and assignments.
 

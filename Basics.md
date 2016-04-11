@@ -25,7 +25,7 @@ Write a C++ program that prompts the user to enter a number between 3 and 12, in
 
 ## Exercise 3: Looping (10 points)
 
-Write a C++ program that prints every number between 330 and 550, inclusive.
+Write a C++ program that prints every integer between 330 and 550, inclusive.
 
 ## Exercise 4: Modulo operator (10 points)
 

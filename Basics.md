@@ -83,7 +83,7 @@ Write a C++ program that prints 100 random numbers between 75 and 125.
 
 Write a C++ program that prints a random floating point number between 0 and 1.
 
-Hint: divide the random integer returned by rand() by MAX_INT, Which is the maximum integer that can be stored in a variable of type int. Make sure you cast MAX_INT to a double so that you get floating point division. MAX_INT is defined in the climits header, so include it as follows.
+Hint: divide the random integer returned by rand() by INT_MAX, Which is the maximum integer that can be stored in a variable of type int. Make sure you cast INT_MAX to a double so that you get floating point division. INT_MAX is defined in the climits header, so include it as follows.
 
 ~~~
 #include <climits>

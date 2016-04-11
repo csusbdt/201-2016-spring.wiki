@@ -21,7 +21,7 @@ To access the built-in functions sin, cos and log2, you need to include the cmat
 
 ## Exercise 2: The if Statement (10 points)
 
-Write a C++ program that prompts the user to enter a number between 3 and 12, inclusive. If the user enters a number inside [3, 12], the problem displays good number, otherwise the program displays bad number.
+Write a C++ program that prompts the user to enter a number between 3 and 12, inclusive. If the user enters a number inside [3, 12], the program displays "good number", otherwise the program displays "bad number".
 
 ## Exercise 3: Looping (10 points)
 

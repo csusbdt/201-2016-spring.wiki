@@ -34,4 +34,4 @@ Implement a function that uses binary search to find the index position of a giv
 
 ## Submit Your Work
 
-Submit your work by sending the url of your Cloud9 workspace to the teaching assistant and CC me.  The subject line of your email should be _201 Assignment: Searching_.
+Submit your work by sending the url of your Cloud9 workspace to the teaching assistant.  The subject line of your email should be _201 Assignment: Searching_.

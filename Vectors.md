@@ -88,4 +88,4 @@ You don't need to write test code for this problem.
 
 ## Submit Your Work
 
-Submit your work by sending the url of your Cloud9 workspace to the teaching assistant and CC me.  The subject line of your email should be _201 Assignment: Vectors_.
+Submit your work by sending the url of your Cloud9 workspace to the teaching assistant.  The subject line of your email should be _201 Assignment: Vectors_.

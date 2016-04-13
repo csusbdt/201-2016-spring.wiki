@@ -38,4 +38,4 @@ Run fast.cpp and notice how quickly it terminates. The reason for this is that t
 
 ## Submit Your Work
 
-Submit your work by sending the url of your Cloud9 workspace to the teaching assistant and CC me.  The subject line of your email should be _201 Assignment: Sorting_.
+Submit your work by sending the url of your Cloud9 workspace to the teaching assistant.  The subject line of your email should be _201 Assignment: Sorting_.

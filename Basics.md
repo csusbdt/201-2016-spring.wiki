@@ -111,6 +111,6 @@ Hint: Read meters into a double. Convert to integer inches, adding .5 to round r
 
 ## Submit Your Work
 
-Submit your work by sending the url of your Cloud9 workspace to the teaching assistant and CC me.  The subject line of your email should be _201 Assignment: Basics_.
+Submit your work by sending the url of your Cloud9 workspace to the teaching assistant.  The subject line of your email should be _201 Assignment: Basics_.
 
 

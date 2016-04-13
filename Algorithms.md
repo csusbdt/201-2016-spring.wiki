@@ -70,4 +70,4 @@ In Exercise 2, you wrote a console application that computes and displays all th
 
 ## Submit Your Work
 
-Submit your work by sending the url of your Cloud9 workspace to the teaching assistant and CC me.  The subject line of your email should be _201 Assignment: Algorithms_.
+Submit your work by sending the url of your Cloud9 workspace to the teaching assistant.  The subject line of your email should be _201 Assignment: Algorithms_.

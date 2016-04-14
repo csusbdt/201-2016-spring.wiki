@@ -9,7 +9,6 @@ Write a console program that prompts the user for 3 double precision floating po
 * the sum of x, y and z
 * the sine of x
 * the cosine of x plus y divided by z
-* cos((x + y) / z)
 * the average of x, y and z
 * the log base 2 of x
 

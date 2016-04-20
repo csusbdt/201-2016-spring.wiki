@@ -27,7 +27,7 @@
 | Apr 11 | [[Constants]]<br> [[Operators]]<br> [[Basic Input Output]]<br> [[Statements and Flow Control]] | [video](https://youtu.be/gh8RXR6VxMo) |
 | Apr 13 | [[Functions]]<br> [[Overloads and Templates]]<br> [[Name Visibility]] | [video](https://youtu.be/bvMXyKfv-wU) |
 | Apr 18 | [[Arrays Lecture]] | [video](https://youtu.be/LglVeP7GLVc) |
-| Apr 20 | [[Character Sequences]] <br> [[Pointers]] |
+| Apr 20 | [[Character Sequences]] <br> [[Pointers]] | [video](https://youtu.be/MxdIBIxQ9jg) |
 | Apr 25 | Application development; see [source code on GitHub](https://github.com/csusbdt/201-2016-spring/tree/master/) |
 | Apr 27 | Application development |
 | May 2  | [[Exam 1]]: covers up to and including arrays   |

@@ -4,7 +4,7 @@ __Figure 1:__
 ~~~
 int i = 3;
 while (i < 27) {
-    cout << i + 1 << endl;
+    cout << i + 1;
     i = i * 3;
 }
 ~~~

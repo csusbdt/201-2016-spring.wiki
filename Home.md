@@ -26,8 +26,8 @@
 | Apr 6  | [[Variables and Types]]<br>[How to Hack an Election](http://www.bloomberg.com/features/2016-how-to-hack-an-election/) | [video](https://youtu.be/jl4gZn7QC20) |
 | Apr 11 | [[Constants]]<br> [[Operators]]<br> [[Basic Input Output]]<br> [[Statements and Flow Control]] | [video](https://youtu.be/gh8RXR6VxMo) |
 | Apr 13 | [[Functions]]<br> [[Overloads and Templates]]<br> [[Name Visibility]] | [video](https://youtu.be/bvMXyKfv-wU) |
-| Apr 18 | [[Arrays Lecture]] <br> [[Character Sequences]] | [video](https://youtu.be/LglVeP7GLVc) |
-| Apr 20 | [[Pointers]] |
+| Apr 18 | [[Arrays Lecture]] | [video](https://youtu.be/LglVeP7GLVc) |
+| Apr 20 | [[Character Sequences]] <br> [[Pointers]] |
 | Apr 25 | Application development; see [source code on GitHub](https://github.com/csusbdt/201-2016-spring/tree/master/) |
 | Apr 27 | Application development |
 | May 2  | [[Exam 1]]: covers up to and including arrays   |

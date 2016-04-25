@@ -27,9 +27,9 @@
 | Apr 11 | [[Constants]]<br> [[Operators]]<br> [[Basic Input Output]]<br> [[Statements and Flow Control]] | [video](https://youtu.be/gh8RXR6VxMo) |
 | Apr 13 | [[Functions]]<br> [[Overloads and Templates]]<br> [[Name Visibility]] | [video](https://youtu.be/bvMXyKfv-wU) |
 | Apr 18 | [[Arrays Lecture]] | [video](https://youtu.be/LglVeP7GLVc) |
-| Apr 20 | [[Character Sequences]] <br> [[Pointers]] | [video](https://youtu.be/MxdIBIxQ9jg) |
-| Apr 25 | Application development; see [source code on GitHub](https://github.com/csusbdt/201-2016-spring/tree/master/) |
-| Apr 27 | Application development |
+| Apr 20 | [[Character Sequences]] | [video](https://youtu.be/MxdIBIxQ9jg) |
+| Apr 25 | <a href="https://www.youtube.com/watch?v=ModQ59muXmU">Mandelbrot Zoom, 750,000,000 iterations</a><br> [[Pointers]] |
+| Apr 27 | Application development; see [source code on GitHub](https://github.com/csusbdt/201-2016-spring/tree/master/) |
 | May 2  | [[Exam 1]]: covers up to and including arrays   |
 | May 4  | Exam 1 results |
 | May 9  | [[Dynamic Memory]] |

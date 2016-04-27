@@ -29,9 +29,9 @@
 | Apr 18 | [[Arrays Lecture]] | [video](https://youtu.be/LglVeP7GLVc) |
 | Apr 20 | Exam prep | [video](https://youtu.be/MxdIBIxQ9jg) |
 | Apr 25 | <a href="https://www.youtube.com/watch?v=ModQ59muXmU">Mandelbrot Zoom, 750,000,000 iterations</a><br> [[Character Sequences]] <br> [[Pointers]] | [video](https://youtu.be/P1a8NdhiG9Q) |
-| Apr 27 | Application development; see [source code on GitHub](https://github.com/csusbdt/201-2016-spring/tree/master/) |
+| Apr 27 | Exam prep | [video](https://youtu.be/JjN8WZ7BlzU) |
 | May 2  | [[Exam 1]]: covers up to and including arrays   |
-| May 4  | Exam 1 results |
+| May 4  | Exam 1 results <br> Application development; see [source code on GitHub](https://github.com/csusbdt/201-2016-spring/tree/master/) |
 | May 9  | [[Dynamic Memory]] |
 | May 11 | [[Structs]]<br> [[Other data types]] |
 | May 16 | [[Classes I]] |

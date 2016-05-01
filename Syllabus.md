@@ -1,4 +1,4 @@
-ua~~~
+~~~
 Course:              CSE 201 Introduction to Computer Science I
 School:              CSUSB
 Quarter:             Spring 2016

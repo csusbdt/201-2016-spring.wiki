@@ -30,7 +30,7 @@ Write test code that thoroughly tests your function. Express your tests using as
 int binarySearch(int a[], int size, int k);
 ~~~
 
-Implement a function that uses binary search to find the index position of a given value k in an array of integers whose elements are in strictly increasing order. searches for a given value k in an array of integers. If the value is found, the function returns the index of the value in the array; otherwise it returns -1. For example, for v = (-2, 4, 5, 6, 8) and k = 1, the function returns -1. and for k = 4 it returns 1. A declaration of the function is given above. Include test code with assertions.
+Implement a function that uses binary search to find the index position of a given value k in an array of integers whose elements are in strictly increasing order. If the value is found, the function returns the index of the value in the array; otherwise it returns -1. For example, for v = (-2, 4, 5, 6, 8) and k = 1, the function returns -1. and for k = 5 it returns 2. A declaration of the function is given above. Include test code with assertions.
 
 ## Submit Your Work
 

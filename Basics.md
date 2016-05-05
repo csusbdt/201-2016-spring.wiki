@@ -82,11 +82,7 @@ Write a C++ program that prints 100 random numbers between 75 and 125.
 
 Write a C++ program that prints a random floating point number between 0 and 1.
 
-Hint: divide the random integer returned by rand() by RAND_MAX, Which is the maximum integer that can be stored in a variable of type int. Make sure you cast RAND_MAX to a double so that you get floating point division. RAND_MAX is defined in the climits header, so include it as follows.
-
-~~~
-#include <climits>
-~~~
+Hint: divide the random integer returned by rand() by RAND_MAX, Which is the maximum integer that can be stored in a variable of type int. Make sure you cast RAND_MAX to a double so that you get floating point division. 
 
 ## Exercise 9: Random float in a range (10 points)
 

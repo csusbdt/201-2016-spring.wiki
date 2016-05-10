@@ -32,15 +32,15 @@
 | Apr 27 | Exam prep | [video](https://youtu.be/JjN8WZ7BlzU) |
 | May 2  | [[Exam 1]]: covers up to and including arrays   |
 | May 4  | binary search <br> Vectors | [video](https://youtu.be/AZIiVRA-TzM) |
-| May 9  | Exam 1 results <br> Application development; see [source code on GitHub](https://github.com/csusbdt/201-2016-spring/tree/master/)<br> [[Dynamic Memory]] | [video](https://youtu.be/lWFPItpwW5s) |
-| May 11 | [[Structs]]<br> [[Other data types]] |
+| May 9  | Exam 1 results <br> <s>[[Dynamic Memory]]</s> | [video](https://youtu.be/lWFPItpwW5s) |
+| May 11 | <s>[[Structs]]</s><br> <s>[[Other data types]]</s> |
 | May 16 | [[Classes I]] |
-| May 18 | [[Special Members]]<br> [[Preprocessor Directives]] |
+| May 18 | <s>[[Special Members]]</s><br> <s>[[Preprocessor Directives]]</s> |
 | May 23 | [[Exam 2]]: covers up to and including sorting |
 | May 25 | Exam 2 results |
 | May 30 | Holiday   |
 | Jun 1  | Application development |
 | Jun 6  | Application development |
 | Jun 8  | Application development |
-| Jun 13 | Application development |
+| Jun 13 | Application development; see [source code on GitHub](https://github.com/csusbdt/201-2016-spring/tree/master/) |
 | Jun 15 | [[Final Exam]] |

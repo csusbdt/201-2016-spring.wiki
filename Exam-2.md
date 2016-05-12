@@ -1,3 +1,5 @@
+Exam 2 covers all material up to and including sorting.  The following are a few example problems.  Refer to the assignments for other problems.
+
 1) Write a function that checks whether two vectors are identical (contain exactly the same elements in the same order). A declaration of the function is shown below. The function returns true if the two vectors are identical; otherwise it returns false.
 ~~~
 bool areIdentical(const vector<int> & a, const vector<int> & b)

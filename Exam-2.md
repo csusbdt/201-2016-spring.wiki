@@ -13,12 +13,12 @@ int minValue(vector<int> & v)
 int countNegatives(int a[100][100]);
 ~~~
 
-4) Implement a function that searches for a given value in a vector of integers. If the value is found, the function returns the index of the value in the vector; otherwise it returns ­1. Do not assume the values are in order; do not use binary search. For example, for v = (­2, 4, 18, 6) the function would return 2 for k = 18 and it would return ­1 for k = 1. A declaration of the function is shown below.
+4) Implement a function that searches for a given value in a vector of integers. If the value is found, the function returns the index of the value in the vector; otherwise it returns ­1. Do not assume the values are in order; do not use binary search. For example, for v = (­2, 4, 18, 6) the function would return 2 for k = 18 and it would return ­-1 for k = 1. A declaration of the function is shown below.
 ~~~
 int search(const vector<int> & v, int k);
 ~~~
 
-5) Implement a function that uses binary search to search for a given value in a vector of integers whose elements are in strictly increasing order. If the value is found, the function returns the index of the value in the vector; otherwise, it returns ­1. You can assume that the values passed into the function are in strictly increasing order. For example, for v = (­2, 4, 5, 6) the function returns ­1 for k = 2 and 1 for k = 4. A declaration of the function is shown below.
+5) Implement a function that uses binary search to search for a given value in a vector of integers whose elements are in strictly increasing order. If the value is found, the function returns the index of the value in the vector; otherwise, it returns ­1. You can assume that the values passed into the function are in strictly increasing order. For example, for v = (­2, 4, 5, 6) the function returns ­1 for k = 4 and -1 for k = 3. A declaration of the function is shown below.
 ~~~
 int binarySearch(const vector<int> & v, int k);
 ~~~

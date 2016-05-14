@@ -84,7 +84,15 @@ vector<int> flatten(int a[100][200]);
 
 Write a function named flatten that takes a 2-dimensional array of integers with 100 rows and 200 columns and returns a vector that contains all of the array's elements. Copy the values a row at a time. In other words, first copy row 0 into the vector, then row 1, then row 2, and so on. The declaration of flatten is given above.
 
-You don't need to write test code for this problem.
+Use the following test code in main.
+
+~~~
+int a[100][200] = { 0 };
+a[1][0] = 3;
+vector<int> v = flatten(a);
+assert(v.size() == 100 * 200);
+assert(v[100] == 3);
+~~~
 
 ## Submit Your Work
 

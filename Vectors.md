@@ -91,7 +91,7 @@ int a[100][200] = { 0 };
 a[1][0] = 3;
 vector<int> v = flatten(a);
 assert(v.size() == 100 * 200);
-assert(v[100] == 3);
+assert(v[200] == 3);
 ~~~
 
 ## Submit Your Work

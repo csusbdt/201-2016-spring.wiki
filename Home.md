@@ -35,7 +35,7 @@
 | May 9  | Exam 1 results <br> <s>[[Dynamic Memory]]</s> | [video](https://youtu.be/lWFPItpwW5s) |
 | May 11 | sorting <br><s>[[Structs]]</s><br> <s>[[Other data types]]</s> | [video](https://youtu.be/uxB41QCzKik) |
 | May 16 | [[Classes I]] | [video](https://youtu.be/9rodd98Cr9k) |
-| May 18 | <s>[[Special Members]]</s><br> <s>[[Preprocessor Directives]]</s> |
+| May 18 | <s>[[Special Members]]</s><br> <s>[[Preprocessor Directives]]</s> | [video](https://youtu.be/2obHvTYasrc)
 | May 23 | [[Exam 2]]: covers up to and including sorting |
 | May 25 | Exam 2 results |
 | May 30 | Holiday   |

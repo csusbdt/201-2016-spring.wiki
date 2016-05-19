@@ -39,8 +39,8 @@
 | May 23 | [[Exam 2]]: covers up to and including sorting |
 | May 25 | Exam 2 results |
 | May 30 | Holiday   |
-| Jun 1  | Application development |
+| Jun 1  | Application development; see [source code on GitHub](https://github.com/csusbdt/201-2016-spring/tree/master/) |
 | Jun 6  | Application development |
 | Jun 8  | Application development |
-| Jun 13 | Application development; see [source code on GitHub](https://github.com/csusbdt/201-2016-spring/tree/master/) |
+| Jun 13 | Application development |
 | Jun 15 | [[Final Exam]] |

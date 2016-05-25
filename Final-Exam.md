@@ -28,3 +28,4 @@ Instances of the Number class represent integers. The integer value they represe
 4) Provide test code for the isPrime function. Use assert statements for this purpose. Make sure
 that your test code executes every line of code in the function.
 
+5) Add a member function named _isLucky_ to the Number class.  When called, this function returns true is the number is divisible by 7 and not by 13.

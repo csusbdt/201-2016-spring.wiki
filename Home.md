@@ -39,7 +39,7 @@
 | May 23 | [[Exam 2]]: covers up to and including sorting |
 | May 25 | Exam 2 results | [video](https://youtu.be/tWwx1l8lHwE) 
 | May 30 | Holiday   |
-| Jun 1  | Application development; see [source code on GitHub](https://github.com/csusbdt/201-2016-spring/tree/master/) |
+| Jun 1  | Application development; see [source code on GitHub](https://github.com/csusbdt/201-2016-spring/tree/master/) | [video](https://youtu.be/D2kNJZbXfh8)
 | Jun 6  | Application development |
 | Jun 8  | Application development |
 | Jun 13 | Application development |

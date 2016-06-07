@@ -40,7 +40,7 @@
 | May 25 | Exam 2 results | [video](https://youtu.be/tWwx1l8lHwE) 
 | May 30 | Holiday   |
 | Jun 1  | Application development; see [source code on GitHub](https://github.com/csusbdt/201-2016-spring/tree/master/) | [video](https://youtu.be/jDL-UoSzcAo)
-| Jun 6  | Application development |
+| Jun 6  | Application development | [video](https://youtu.be/8dg2LUWRuPk)
 | Jun 8  | Application development |
 | Jun 13 | Application development |
 | Jun 15 | [[Final Exam]] |

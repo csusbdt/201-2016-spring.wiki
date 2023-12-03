@@ -31,7 +31,7 @@ __3) In OS X__
 
 You can easily use a Mac to do the assignments in this course. However, you will need to install Xcode to have access to a C++ compiler. You can get XCode for free from the App Store.
 
-On a Mac, I recommend that you use work from the command line in the way that I demonstrate in lecture
+On a Mac, I recommend that you work from the command line in the way that I demonstrate in lecture
 rather than using the graphical user interface of XCode. However, it is good to learn the XCode graphical interface, so you have the time and interest, I encourage you to do this.
 
 __4) In Linux__

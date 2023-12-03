@@ -15,8 +15,6 @@ Teaching Assistants: Juan Nevares   nevaresj@coyote.csusb.edu
 Website:             https://github.com/csusbdt/201-2016-spring/wiki/
 ~~~
 
-Textbook:            Online, see [[Reading]]
-
 ## Course Format
 
 In lecture, I will cover the material in the course [[Reading]]. During our weekly lab sessions, you will perform activities to improve your understanding of some of the material presented in lecture. I will assign programming problems that you will complete inside and outside of lab. There will be 2 exams and a final exam.

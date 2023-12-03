@@ -14,6 +14,7 @@ Teaching Assistants: Juan Nevares   nevaresj@coyote.csusb.edu
                      Joshua Marsden joshuamarsden@gmail.com
 Website:             https://github.com/csusbdt/201-2016-spring/wiki/
 ~~~
+
 Textbook:            Online, see [[Reading]]
 
 ## Course Format

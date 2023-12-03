@@ -7,14 +7,14 @@ Lecture:             Mon 12:00 - 1:15, JB 113
                      Wed 12:00 - 1:15, JB 113
 Lab A:               Mon 1:30 - 3:20, JB 358
 Lab B:               Wed 1:30 - 3:20, JB 358
-Textbook:            Online, see [[Reading]]
 Instructor:          Dr. David Turner
 Email:               dturner@csusb.edu
 Office hours:        JB 340, Mon. 3:30 - 5:30, Wed 3:30 - 5:30
 Teaching Assistants: Juan Nevares   nevaresj@coyote.csusb.edu
                      Joshua Marsden joshuamarsden@gmail.com
 Website:             https://github.com/csusbdt/201-2016-spring/wiki/
-~~~
+Textbook:            Online, see ~~~[[Reading]]
+
 
 ## Course Format
 
